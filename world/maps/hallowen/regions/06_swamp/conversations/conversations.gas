@@ -1,0 +1,25 @@
+[shop]
+{
+	[text*]
+	{
+		choice = shop;
+		screen_text = "Out in the sssswamp for good bargainsssss? Perhapssss you have heard of my famoussss ssssstore? No? What a shame. Let usssss fiksssss it. Browsssse, browsssse, you'll believe me ssssoon enough.";
+	  f scroll_rate = 10.000000;
+	}
+}
+[zaurask_1]
+{
+	[text*]
+	{
+		screen_text = "The undead are pessssky, right? They don't even tasssste right. But be wary ssssstranger, it is far worse near the zzzzigurat. Believe me, far, far worsssse. The dragon sssirclesss above and the ssssentinelssss are ruthlesssss, animated by ancient powersssss. Powerssss that terrify me, sssstranger, assss they should you. But at leasssst they pressserve the human flesh much better and tasty than the ssssswamp.";
+	  f scroll_rate = 10.000000;
+	}
+}
+[zaurask_informative]
+{
+	[text*]
+	{
+		screen_text = "You ssssseek the dragon? You are in luck, sssstranger, we sssssaw it fly over ussss not too long ago. Jusssst a little further on thisss path, there issss a zzzzigurat, yessss, the one where the dragon lurksssss. You are sure to find it there. But the zzzigurat, it isss guarded by terrible beingssss, yesss, the onesss that were human onssse, but no more. They bow to will of ancient evil, yesssss, they do, and they will rip you apart if you do not kill them firssssst. Heed my warning, sssstranger, painful will be your death if you are lucky. If not, you will be joining them, yesss, you likely will.";
+	  f scroll_rate = 10.000000;
+	}
+}

@@ -1,0 +1,99 @@
+[t:barrel_swp_01,n:0x0080024d]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  p position = -2.57626,-0.835941,2.06543,0x2b94b4da;
+	}
+}
+[t:barrel_swp_01,n:0x0080024e]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  q orientation = -0.482245,-0.517145,0.517145,-0.482245;
+	  p position = -2.96381,-0.927072,1.27475,0x2b94b4da;
+	}
+}
+[t:barrel_swp_01,n:0x0080024f]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  p position = -2.5257,-1.25,-1.48147,0x2b94b4da;
+	}
+}
+[t:crate_swp_01,n:0x00800251]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.53488,-1.25,1.98316,0x2b94b4da;
+	}
+}
+[t:barrel_swp_01,n:0x00800253]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  p position = -1.23996,-0.75,2.1125,0x57d4ca23;
+	}
+}
+[t:barrel_swp_01,n:0x00800255]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  p position = -1.18939,-0.75,-1.4344,0x57d4ca23;
+	}
+}
+[t:crate_swp_01,n:0x00800256]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.19858,-0.75,2.03022,0x57d4ca23;
+	}
+}
+[t:barrel_swp_01,n:0x00800257]
+{
+	[aspect]
+	{
+	  b is_invincible = true;
+	  b is_selectable = false;
+	}
+	[placement]
+	{
+	  p position = -1.23099,0.268255,-1.46069,0x57d4ca23;
+	}
+}

@@ -1,0 +1,2606 @@
+[t:ann_r06_krakbone,n:0x008001d6]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.32076,-18.3596,-5.20257,0x00ffa3aa;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d7]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.53764,-18.4093,-3.58778,0x00ffa3aa;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d3]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.84079,-18.3594,-5.66235,0x84f8455b;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d4]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.49452,-18.3601,-5.65973,0x84f8455b;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d5]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.91417,0,-0.0167961,0x8bbb77b4;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001ba]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -3.98932,0.214275,0.428551,0x8caf459d;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001bb]
+{
+	[placement]
+	{
+	  p position = -2.50294,-0.147924,-0.295849,0x8caf459d;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001bc]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -1.40514,-0.544453,-0.940189,0x8caf459d;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008001bf]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -1.45384,-0.155148,-0.173756,0x8caf459d;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008001c0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -3.41647,0.0616837,0.123367,0x8caf459d;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008001c2]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -3.4074,0.00531006,0.0106201,0x8caf459d;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800114]
+{
+	[placement]
+	{
+	  q orientation = 0,6.69448e-007,0,1;
+	  p position = 1.64485,-1.03551,-2.71488,0xefd15b14;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = -3.56819,-1,-3.47848,0xd745c114;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e5]
+{
+	[placement]
+	{
+	  q orientation = 0,4.71115e-007,0,1;
+	  p position = -3.63534,-1.2,1.0114,0x8a1d8709;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e6]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.41215,-18.3881,-5.54761,0x3c379431;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001b7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 2.46066,-0.398682,-0.797363,0xd745c114;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001b8]
+{
+	[placement]
+	{
+	  p position = 3.84921,-0.289387,-0.578773,0xd745c114;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001b9]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 2.37368,0.278913,0.557827,0xd745c114;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001bd]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.919983,-0.613849,-0.959679,0xd745c114;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001be]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.899422,-0.166097,-0.0570488,0xd745c114;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008001c1]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 3.01088,0.00943756,0.0188751,0xd745c114;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080017d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.60832,0,2.41062,0x34c1d17f;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001b1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.581709,0,4.55364,0x34c1d17f;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000b2]
+{
+	[placement]
+	{
+	  p position = 1.7862,0.266647,0.533294,0x2b729cc7;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000b0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.82707,0.192094,0.384188,0x245acfdc;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000b1]
+{
+	[placement]
+	{
+	  p position = -3.08385,0.623839,1.61919,0x245acfdc;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000b3]
+{
+	[placement]
+	{
+	  p position = 3.07775,1,3.82239,0xa3e1d67b;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008000b4]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.11077,1,2.68133,0xa3e1d67b;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000b5]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 1.43293,1,3.1098,0xa3e1d67b;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000b6]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.66586,1,1.81651,0xa3e1d67b;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008000b7]
+{
+	[placement]
+	{
+	  q orientation = 0,6.46033e-009,0,1;
+	  p position = 2.22623,1,2.30854,0xa3e1d67b;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e3]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.41253,-1,-3.82719,0xa3e1d67b;
+	}
+}
+[t:ann_r06_krakbone,n:0x008000a9]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 6.43932,0,0.785586,0x538080bf;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080015b]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707106,0,-0.707107;
+	  p position = -3.61628,0,2.74946,0x538080bf;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080015c]
+{
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382684;
+	  p position = -2.72411,0,0.837458,0x538080bf;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080015d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 5.4154,0,-0.817429,0x538080bf;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e4]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.809532,-18.1951,-3.24906,0x1807e4b2;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d8]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.99022,-18.3177,-5.86827,0xeb004591;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d9]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.65042,-18.3,-4.68591,0xeb004591;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008000c7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.36751,1,1.44016,0x2c4920be;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000c8]
+{
+	[placement]
+	{
+	  p position = 2.36397,1,3.22149,0x2c4920be;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000b8]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -1.2041,1,2.33189,0x66eb0405;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.142254,0,-0.275238,0x96384af3;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008000d7]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -0.0116882,0.00730526,-3.27836,0xc3ce3bef;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008000d5]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -0.268647,0.134325,2.25291,0x1efd149f;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x008000d6]
+{
+	[placement]
+	{
+	  p position = -2.41706,0.873162,3.34726,0x1efd149f;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000c9]
+{
+	[placement]
+	{
+	  p position = -1.43975,0,2.33425,0xe3844dca;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000ca]
+{
+	[placement]
+	{
+	  p position = -3.75482,-9.53674e-007,2.48484,0xe3844dca;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000cb]
+{
+	[placement]
+	{
+	  p position = -3.94761,0,1.26109,0xe3844dca;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000cc]
+{
+	[placement]
+	{
+	  p position = -2.32733,0,1.1149,0xe3844dca;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008000cd]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -2.6732,0,2.25148,0xe3844dca;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000c2]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 3.92633,-1,-3.18277,0x2108463f;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008000c3]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-4.69147e-008;
+	  p position = 2.0152,-1,-3.43146,0x2108463f;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000c6]
+{
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382683;
+	  p position = 2.67755,-1,-2.86871,0x2108463f;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001dc]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -2.55638,0,-0.999374,0xae25facf;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e2]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.44483,-18.3,-6.8997,0x9c76e8d3;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008000be]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 1.44058,0.0357533,0.211361,0x37e25ee6;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000c4]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -3.93377,-1,-3.69951,0x8867e1e3;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000c5]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,-0.707107;
+	  p position = 1.84781,-1.25,0.923051,0x6854855c;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000a5]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 1.47114,0,-0.864687,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000a6]
+{
+	[placement]
+	{
+	  p position = 3.37749,0,-0.522853,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000a7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.63489,0,-1.69913,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000a8]
+{
+	[placement]
+	{
+	  q orientation = 0,-1,0,-1.66939e-007;
+	  p position = 2.00619,0,0.709247,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008000aa]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,6.49566e-008;
+	  p position = 3.76685,0,0.797158,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x008000ab]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.923879,0,-0.382683;
+	  p position = 1.24623,0,0.406211,0x9aa5452c;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000bf]
+{
+	[placement]
+	{
+	  p position = -0.0432978,0.0270615,-1.21012,0x5e110575;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000c0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.835041,-0.417521,-1.19892,0x5e110575;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000c1]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = -0.0818191,0.051137,-3.02511,0x5e110575;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000ac]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.229701,9.53674e-007,1.68339,0xae521d68;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000ad]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 3.57028,1,2.80114,0x454bf1e8;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080013d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382684,0,0.923879;
+	  p position = 0.712983,0,-0.708664,0xa3d74126;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008001c4]
+{
+	[placement]
+	{
+	  q orientation = 0,2.98023e-008,0,1;
+	  p position = -2.52497,-18.3585,-6.71591,0x9c7717fd;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008001c5]
+{
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382684;
+	  p position = -1.01137,-1,-3.5615,0x1dad8e2a;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x008001c6]
+{
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,0.382684;
+	  p position = -1.35364,-1,-1.56717,0x1dad8e2a;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000ae]
+{
+	[placement]
+	{
+	  p position = 0.275646,0.940204,3.0017,0xfcad4210;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008000af]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 1.44418,0.985338,3.4267,0xfcad4210;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008001c3]
+{
+	[placement]
+	{
+	  q orientation = 0,-1,0,-5.62344e-007;
+	  p position = 2.39379,0,2.25099,0xc23c1006;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008001c7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 3.82857,0,1.43616,0xc23c1006;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001dd]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.54638,0,1.63594,0x8da6d437;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ee]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.49229,0,1.30774,0xb00aba12;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001de]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.15709,0,3.81474,0x0dd2f408;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001df]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.815798,0,1.37149,0x0dd2f408;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e0]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.381617,0,-1.59447,0x0dd2f408;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000e5]
+{
+	[placement]
+	{
+	  p position = 2.45287,1,2.89404,0xbca6eb85;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000e6]
+{
+	[placement]
+	{
+	  p position = 2.82501,1,3.63224,0xbca6eb85;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000de]
+{
+	[placement]
+	{
+	  p position = -0.551367,9.53674e-007,2.87954,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000df]
+{
+	[placement]
+	{
+	  p position = -1.71183,-9.53674e-007,1.60234,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000e0]
+{
+	[placement]
+	{
+	  p position = 0.455198,0,2.18053,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000e1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,0.382683;
+	  p position = -0.883698,0,2.55928,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000e2]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 1.84796,0,3.2346,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000e3]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.58878,0,0.808392,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008000e4]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 1.17935,0,2.41111,0xe63d61ac;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000eb]
+{
+	[placement]
+	{
+	  p position = 3.49783,0.769081,2.3454,0x5c9e2fd0;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ec]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -2.6132,0,2.96407,0xb00aba12;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ed]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.9124,0,0.763168,0xb00aba12;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f3]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-7.15256e-007;
+	  p position = -3.49985,0,1.23964,0xfeac870c;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f2]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.13319,0,0.00443268,0xfeac870c;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ef]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 7.78605,0,-6.60052,0xa407c2cc;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f0]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 8.09776,0,-8.6255,0xa407c2cc;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 5.06815,0,-6.39603,0xa407c2cc;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000ec]
+{
+	[placement]
+	{
+	  p position = -1.9591,0.766383,2.33191,0x200ce5d2;
+	}
+}
+[t:ann_r06_zombie_goo_walker_boss_01,n:0x008000e7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -3.66466,0.90286,2.78375,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000e8]
+{
+	[placement]
+	{
+	  p position = -2.03598,0.681552,1.45634,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x008000e9]
+{
+	[placement]
+	{
+	  p position = -2.3339,0.429935,0.859869,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000ea]
+{
+	[placement]
+	{
+	  p position = -3.88818,0.597782,1.41203,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000ed]
+{
+	[placement]
+	{
+	  p position = -3.53601,0.999999,3.63468,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000ee]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -2.47637,0.955871,2.83202,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000ef]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.91369,0.858691,2.04662,0xfa972180;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800103]
+{
+	[placement]
+	{
+	  p position = -3.09228,0.472029,0.944057,0xe7a91390;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000fe]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.00567627,-0.6838,-1.47205,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000ff]
+{
+	[placement]
+	{
+	  p position = 1.98962,-0.260183,-0.520367,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800100]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 2.01512,0.0515633,0.103127,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x00800101]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 2.43948,0.24472,0.489441,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800102]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 2.42981,0.4688,0.937599,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800104]
+{
+	[placement]
+	{
+	  p position = 0.301605,-0.150806,-0.534409,0xccafa591;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x0080010b]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 3.48517,1,2.23957,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x0080010c]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 2.98428,1,3.15088,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080010d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 3.11609,1,1.52296,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x0080010e]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 2.00339,1,1.74873,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x0080010f]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,0.382683;
+	  p position = 2.21577,1,3.57487,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800110]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 2.54358,1,2.42329,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800111]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 3.04338,1,3.68566,0x5ecf3c92;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800105]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -0.229736,1,3.25323,0xdebeb4c2;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800106]
+{
+	[placement]
+	{
+	  p position = 0.740283,1,3.37632,0xdebeb4c2;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x0080010a]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.66939e-007,0,-1;
+	  p position = 0.658813,1,3.84627,0xdebeb4c2;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800107]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -0.0354691,0.952697,3.78862,0x8c4ac9a8;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800108]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -0.637642,0.98286,3.53291,0x8c4ac9a8;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800109]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -0.30056,0.649837,2.4115,0x8c4ac9a8;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000f1]
+{
+	[placement]
+	{
+	  p position = 3.43549,0.810516,2.55258,0x4f90fbee;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008000f6]
+{
+	[placement]
+	{
+	  p position = 3.07647,0.633652,1.66826,0x4f90fbee;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000f0]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -2.86512,0.957289,2.50621,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000f2]
+{
+	[placement]
+	{
+	  p position = -3.51838,0.771269,2.02523,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000f3]
+{
+	[placement]
+	{
+	  p position = -1.86005,0.80716,1.80579,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x008000f4]
+{
+	[placement]
+	{
+	  p position = -3.06586,0.572752,1.20371,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008000f5]
+{
+	[placement]
+	{
+	  p position = -1.33147,0.589005,1.09657,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008000f7]
+{
+	[placement]
+	{
+	  p position = -3.78923,0.595415,1.33217,0xaae3535f;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008000f8]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.10201,0.893576,2.67348,0xaae3535f;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ea]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = 2.98627,-3.15,-3.8907,0xf44bb88b;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001eb]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.78975,-18.3,-7.46053,0x5f4f847d;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001da]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.38551,0,-0.899715,0xee4da023;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001db]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.748703,0,-1.27471,0xee4da023;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e8]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-7.15256e-007;
+	  p position = 2.92334,-1,-2.20554,0x88562a38;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001e9]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = 3.37143,-1,0.501419,0x4b932664;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008000d9]
+{
+	[placement]
+	{
+	  q orientation = 0,1.66939e-007,0,1;
+	  p position = 2.25262,0.699267,3.09964,0x78446774;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x008000da]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -1.7746,0,-1.99501,0xbcec3c8d;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x008000db]
+{
+	[placement]
+	{
+	  p position = -3.60349,1,3.47686,0x88562a38;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000dc]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,-0.382683;
+	  p position = 3.53667,0.952183,3.0906,0x78446774;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008000d8]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 0.484421,1,3.57101,0xa8973384;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008000dd]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -0.528091,1,3.62666,0xa8973384;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f4]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = -3.85168,0,-0.677811,0xcc422597;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f5]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = -1.60315,0,-0.880402,0xcc422597;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f6]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.49956,0,1.57367,0x86c0410e;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f7]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.31059,0,1.7487,0x86c0410e;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f8]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-7.15256e-007;
+	  p position = 1.63908,0,1.49956,0x3c1da91f;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x00800112]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.30052,-0.468735,-0.937469,0x08d3a8db;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800117]
+{
+	[placement]
+	{
+	  p position = 3.75529,0.234955,0.46991,0x08d3a8db;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800118]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.56804,-0.144711,-0.289421,0x08d3a8db;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x00800113]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -0.902618,-0.451309,2.90533,0xfdc5cbfe;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x00800115]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 0.389717,0.180219,3.76576,0xfdc5cbfe;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800116]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 0.0220184,0.0088073,3.16664,0xfdc5cbfe;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001f9]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.0710297,-18,-6.19054,0x806c89bd;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800119]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 1.72328,-1,-0.382324,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x0080011a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 0.288116,-0.633963,-0.964645,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080011b]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.697784,-1,-1.437,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080011c]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 1.29777,-0.774894,-0.183716,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x0080011d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 1.22771,-1,-1.91533,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080011e]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -0.0121307,-1,-2.14209,0x8935f8f8;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800123]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -2.15951,-0.247327,-0.494654,0x5499f69d;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800124]
+{
+	[placement]
+	{
+	  p position = -3.33727,-0.318572,-0.637145,0x5499f69d;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800125]
+{
+	[placement]
+	{
+	  p position = -2.22181,-0.502801,-1.0056,0x5499f69d;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001fc]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.693939,-18.0551,-4.25283,0xace00571;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001fb]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.67325,0,1.15577,0x2954ed37;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001fd]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.14336,-18.227,-3.89206,0xbd48c9a9;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001fe]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.481598,-18.2085,-3.96608,0xbd48c9a9;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800201]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 3.86317,0,0.712677,0xc0341a7d;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800202]
+{
+	[placement]
+	{
+	  q orientation = 0,-2.61307e-007,0,1;
+	  p position = 0.94412,0,-0.794813,0xdb087249;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x00800142]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.91367,0.0160885,0.032177,0xeb3ea48f;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800144]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.46594,0.20397,0.40794,0xeb3ea48f;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800204]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.44594,0,-1.96576,0xd8a4930d;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x00800154]
+{
+	[placement]
+	{
+	  q orientation = 0,2.98023e-008,0,1;
+	  p position = -3.00838,0,3.16962,0x7747f33c;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x00800156]
+{
+	[placement]
+	{
+	  q orientation = 0,2.98023e-008,0,1;
+	  p position = -3.86209,0,3.59387,0x7747f33c;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800150]
+{
+	[placement]
+	{
+	  p position = -3.17098,1,3.54984,0x1c87685a;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x00800155]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 2.32568,-1,-3.6161,0x928ff601;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080014e]
+{
+	[placement]
+	{
+	  p position = -3.86916,1,3.43335,0x5d2591c9;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800203]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -5.76707,-18.3471,-6.76159,0x9195ec1a;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800207]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = 3.70938,-1,-2.52166,0xf03deee6;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800208]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 1.24863,0,-0.467615,0x9cb75b5c;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080014d]
+{
+	[placement]
+	{
+	  p position = -3.06264,0.934609,2.17666,0x914b8e3f;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x0080014f]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-2.98023e-008;
+	  p position = -3.22976,0.950953,3.21045,0x914b8e3f;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800151]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.593868,-0.296934,2.76285,0x914b8e3f;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x00800152]
+{
+	[placement]
+	{
+	  p position = 0.728323,-0.364161,1.70691,0x914b8e3f;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x00800153]
+{
+	[placement]
+	{
+	  p position = -0.204544,0.0818176,2.83942,0x914b8e3f;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x0080015e]
+{
+	[placement]
+	{
+	  p position = 0.244476,-0.214929,0.009022,0x14a5d58e;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x0080015f]
+{
+	[placement]
+	{
+	  p position = 0.0621052,0.564556,0.750386,0x14a5d58e;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800160]
+{
+	[placement]
+	{
+	  p position = 1.75458,-0.189537,-0.317719,0x14a5d58e;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800161]
+{
+	[placement]
+	{
+	  p position = 0.244904,-0.491739,-0.560482,0x14a5d58e;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800162]
+{
+	[placement]
+	{
+	  p position = -0.710724,0.74753,1.3651,0x14a5d58e;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800163]
+{
+	[placement]
+	{
+	  p position = -0.47348,-0.163361,0.0549088,0x14a5d58e;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020f]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -6.7915,-18.714,-4.24405,0xadbade96;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800210]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 0.671906,-18.3308,-3.47681,0x95caeada;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800213]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 6.92429,-18.5689,1.78477,0x86c5c50a;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800212]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.30038,-18.8,-5.61505,0xaf7ec8df;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800214]
+{
+	[placement]
+	{
+	  q orientation = 0,5.96046e-007,0,1;
+	  p position = -1.35239,-18.5121,-7.15176,0xaf7ec8df;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800181]
+{
+	[placement]
+	{
+	  p position = 0.703249,-0.351624,1.6897,0xc15743a2;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800182]
+{
+	[placement]
+	{
+	  p position = 0.764301,-0.382151,2.94474,0xc15743a2;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800191]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,-0.707107;
+	  p position = 2.88385,0,-0.943087,0xdc2dfc22;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800192]
+{
+	[placement]
+	{
+	  p position = 3.58698,0,0.318804,0xdc2dfc22;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x00800193]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 1.76953,-1,0.289438,0x25b5105a;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x00800194]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382684,0,0.92388;
+	  p position = 1.29144,-1,0.498758,0x25b5105a;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021c]
+{
+	[placement]
+	{
+	  q orientation = 0,7.15256e-007,0,1;
+	  p position = -3.57493,0,3.57724,0x169ae293;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.31598,0,6.82028,0x169ae293;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021b]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.34245,0,4.56516,0x169ae293;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800221]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.3737,0,10.2305,0x030ff0c3;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800222]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.912081,0,8.85773,0x030ff0c3;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800229]
+{
+	[placement]
+	{
+	  p position = 0.225189,1,3.91661,0xf2ff3e1c;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001a0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.933895,-0.491524,0.291626,0x67105936;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001a1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = 0.234226,-0.123277,0.0324097,0x67105936;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001a2]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.97661,-1,-3.42349,0x67105936;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001a3]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.16966,-1,-3.84116,0x67105936;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008001a4]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 1.77805,-1,-2.19153,0x67105936;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008001a5]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 1.92223,-1,-0.844696,0x67105936;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080022a]
+{
+	[placement]
+	{
+	  p position = -3.55907,1,-0.313385,0xbd909e86;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080022b]
+{
+	[placement]
+	{
+	  p position = -3.44608,0.990015,-1.7373,0xbd909e86;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080022c]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = -2.96841,0.901558,-0.610077,0xbd909e86;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080022d]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = -3.44476,0.988951,-2.17682,0xbd909e86;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008001a6]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 3.35031,-0.540941,-1.08188,0x8eac383d;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008001a7]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.34867,1,3.62578,0x8eac383d;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x008001a8]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.23786,0.728716,2.14358,0x8eac383d;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x008001aa]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.49106,0.0638409,0.127682,0x8eac383d;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008001ab]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 2.2818,0.830301,2.6515,0x8eac383d;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008001ac]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 3.9729,0.555228,1.27614,0x8eac383d;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021f]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.75356,0,-0.21817,0x8e408aa4;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800223]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = 2.95511,0,1.02877,0x0d9f24c5;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800224]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = -0.269348,0,0.52586,0x0d9f24c5;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.26785,0,-1.01869,0x705ba0ce;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080021e]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.02243,0,-0.0957947,0x705ba0ce;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x0080019f]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,0.382683;
+	  p position = 3.75492,-18.3,-5.62088,0x49fb963c;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800217]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.16861,0,-2.22403,0x6308608a;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800218]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -2.7909,0,2.98654,0x6308608a;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080018e]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -1.31927,-18.3803,-5.5788,0x4d0d0746;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080019b]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = 1.37124,0,0.956134,0x1fd6d290;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080019c]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = 0.283083,0,-0.89537,0x1fd6d290;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x0080019d]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = -0.368105,0,0.958869,0x1fd6d290;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x0080019e]
+{
+	[placement]
+	{
+	  q orientation = 0,-1.01321e-006,0,1;
+	  p position = 1.72965,0,-1.68078,0x1fd6d290;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800219]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.966106,0,-0.0647283,0x6308608a;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x0080018c]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = -3.39731,-1,-2.77785,0x549a57b3;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800190]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.43671,-1,-2.36359,0x549a57b3;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800180]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.615267,-0.307633,-3.45172,0xd0d954f8;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800183]
+{
+	[placement]
+	{
+	  p position = 0.805907,-0.402952,-2.36574,0xd0d954f8;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800184]
+{
+	[placement]
+	{
+	  p position = 2.12195,-0.442014,-1.215,0xd0d954f8;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800187]
+{
+	[placement]
+	{
+	  p position = 3.13571,-0.310863,-0.758192,0xd0d954f8;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800188]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 3.8974,-1,-2.7233,0xd0d954f8;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x0080018b]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = 3.76431,-0.527007,-1.05401,0xd53a2911;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x0080018d]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.64899,-1,-2.50025,0xd53a2911;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080018f]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 3.4935,-0.826289,-1.65258,0xd53a2911;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800185]
+{
+	[placement]
+	{
+	  p position = -3.88294,-0.275067,-0.550134,0x91db0bfa;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800186]
+{
+	[placement]
+	{
+	  p position = -2.43911,-0.260308,-0.520616,0x91db0bfa;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800189]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -3.79077,-1,-3.723,0x91db0bfa;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080018a]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.92388,0,0.382683;
+	  p position = -3.27539,-1,-2.66492,0x91db0bfa;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080017a]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -2.23141,-0.472655,-0.94531,0xf979cffb;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x0080017b]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.49301,-1,-2.12471,0xf979cffb;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x0080017c]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = 0.245088,-1.14254,-2.57465,0xf979cffb;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x0080017e]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -1.13504,-1.06787,-3.32131,0xf979cffb;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x0080017f]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -3.18518,-1,-2.2866,0xf979cffb;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x00800171]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,2.98023e-008;
+	  p position = 1.45151,-1,-0.154632,0xec75d5bd;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x00800172]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-2.98023e-008;
+	  p position = 0.531097,-0.944616,0.560375,0xec75d5bd;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800173]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,2.98023e-008;
+	  p position = 0.728576,-0.930458,1.50303,0xec75d5bd;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080016c]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,2.44141e-007;
+	  p position = -2.33133,-1,-1.69296,0x4510eb3c;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x0080016d]
+{
+	[placement]
+	{
+	  p position = -3.36056,-0.988092,-1.04443,0x4510eb3c;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x0080016e]
+{
+	[placement]
+	{
+	  q orientation = 0,-2.98023e-008,0,1;
+	  p position = -3.31622,-1,-1.80513,0x4510eb3c;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x0080016f]
+{
+	[placement]
+	{
+	  q orientation = 0,-2.98023e-008,0,1;
+	  p position = -3.28012,-1,-1.80179,0x4510eb3c;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x00800170]
+{
+	[placement]
+	{
+	  q orientation = 0,-2.98023e-008,0,1;
+	  p position = -1.58817,-0.873966,-0.31965,0x4510eb3c;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020c]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 7.05734,-18.5324,0.916626,0x4ea17e6f;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -2.2034,0,2.11076,0x9b92cbbd;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020e]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -3.30838,0,-1.25435,0x9b92cbbd;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800209]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 4.19944,-18.3812,-5.57508,0xac678b3e;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 7.01193,0,0.972786,0xa44dc45d;
+	}
+}
+[t:ann_r06_krakbone,n:0x0080020b]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 5.07892,0,0.377356,0xa44dc45d;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800205]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.19289,0,7.72867,0x98eefe31;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800206]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 3.71685,0,5.37662,0x98eefe31;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800145]
+{
+	[placement]
+	{
+	  p position = -3.28253,0.389157,0.778315,0x90d77dd9;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800146]
+{
+	[placement]
+	{
+	  p position = -1.76911,0.0822163,0.135569,0x90d77dd9;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800147]
+{
+	[placement]
+	{
+	  p position = -1.93601,-0.0546594,-0.10932,0x90d77dd9;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800148]
+{
+	[placement]
+	{
+	  p position = -1.72336,0.39525,0.75592,0x90d77dd9;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x00800149]
+{
+	[placement]
+	{
+	  p position = -2.68503,-0.191138,-0.382276,0x90d77dd9;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001ff]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -0.0586824,-18.301,-5.8959,0x5ba72f34;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800200]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.11389,0,1.82736,0x194549ad;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800129]
+{
+	[placement]
+	{
+	  p position = -3.22197,1,1.90622,0xf3fcbb45;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001fa]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.62238,-18.0084,-6.50554,0x806c89bd;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800128]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -3.04941,0,-0.178716,0xd16dc738;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x0080012a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.382683,0,0.92388;
+	  p position = -2.63204,0,-1.1073,0xd16dc738;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x0080012b]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -2.5564,0,-1.62177,0xd16dc738;
+	}
+}
+[t:ann_r06_zombie_magic_04,n:0x0080012c]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.32408,0,0.544486,0xd16dc738;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080012d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,-0.382683;
+	  p position = -1.86729,0,-0.749909,0xd16dc738;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x00800132]
+{
+	[placement]
+	{
+	  p position = 2.41727,0,1.53135,0x297d10ec;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800133]
+{
+	[placement]
+	{
+	  p position = 2.6712,-4.76837e-007,0.592164,0x297d10ec;
+	}
+}
+[t:ann_r06_zombie_magic_02,n:0x00800135]
+{
+	[placement]
+	{
+	  p position = 1.86624,4.76837e-007,0.67611,0x297d10ec;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800137]
+{
+	[placement]
+	{
+	  p position = 0.916671,0,1.74132,0x297d10ec;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800138]
+{
+	[placement]
+	{
+	  p position = 1.24865,0,0.431327,0x297d10ec;
+	}
+}
+[t:ann_r06_zombie_physical_03,n:0x00800126]
+{
+	[placement]
+	{
+	  p position = -0.874451,-0.275953,-0.157387,0x76ca909e;
+	}
+}
+[t:ann_r06_zombie_physical_04,n:0x00800127]
+{
+	[placement]
+	{
+	  p position = -1.74733,-0.160347,-0.320694,0x76ca909e;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800134]
+{
+	[placement]
+	{
+	  p position = -0.855815,0,-1.19709,0xfe39f36c;
+	}
+}
+[t:ann_r06_zombie_physical_02,n:0x00800136]
+{
+	[placement]
+	{
+	  p position = -1.80003,0,-1.02861,0xfe39f36c;
+	}
+}
+[t:ann_r06_zombie_physical_01,n:0x00800143]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-3.03745e-007;
+	  p position = 2.96909,0.595313,1.47656,0xeb3ea48f;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800157]
+{
+	[placement]
+	{
+	  p position = -2.99229,0,1.7234,0x9c6c7389;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800158]
+{
+	[placement]
+	{
+	  p position = -3.11024,0,-0.0988485,0x9c6c7389;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x00800159]
+{
+	[placement]
+	{
+	  p position = -3.6703,-9.53674e-007,-1.67912,0x9c6c7389;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x0080015a]
+{
+	[placement]
+	{
+	  p position = -3.43462,3.85,2.85227,0x608cea46;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x0080014a]
+{
+	[placement]
+	{
+	  p position = -0.954346,-9.53674e-007,0.30627,0x5734e457;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x0080014b]
+{
+	[placement]
+	{
+	  p position = -2.76461,0,1.243,0x5734e457;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x0080014c]
+{
+	[placement]
+	{
+	  p position = -0.548262,0,1.61406,0x5734e457;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008001a9]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -3.29492,-0.00928497,-0.0185699,0xaa9813a8;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008001ad]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.20996,0.719892,1.58855,0xc24e9643;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008001ae]
+{
+	[placement]
+	{
+	  p position = -2.35907,0.888402,3.1521,0xc24e9643;
+	}
+}
+[t:ann_r06_zombie_magic_03,n:0x008001b2]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -1.66669,0.767759,1.7527,0xc24e9643;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001b4]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.382683,0,0.92388;
+	  p position = -2.21588,0.791557,0.152416,0xc24e9643;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008001af]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.79472,0.983902,2.59088,0x36ec35b5;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x008001b0]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -0.265124,0.132562,1.63813,0x36ec35b5;
+	}
+}
+[t:ann_r06_zombie_magic_01,n:0x008001b3]
+{
+	[placement]
+	{
+	  q orientation = 0,-4.69147e-008,0,1;
+	  p position = -1.21141,0.978703,1.35855,0x36ec35b5;
+	}
+}
+[t:ann_r06_zombie_goo_walker,n:0x008001b5]
+{
+	[placement]
+	{
+	  q orientation = 0,-4.69147e-008,0,1;
+	  p position = -3.99799,0.928428,1.26065,0x36ec35b5;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800225]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.56956,-18.3,-6.17575,0x376b9915;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800226]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.24985,0,1.20132,0xde2b0b3f;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800220]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = -1.15214,0,-1.48816,0xb595ed49;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800227]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707106,0,0.707107;
+	  p position = 2.01376,0,-1.64102,0x94b7344d;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800215]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.56815,-18.5788,-3.20183,0xc1224cf9;
+	}
+}
+[t:ann_r06_krakbone,n:0x00800216]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.78985,-18.5003,-3.60745,0x9fe957ea;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001cf]
+{
+	[placement]
+	{
+	  q orientation = 0,7.15256e-007,0,1;
+	  p position = -3.59344,-0.981145,-2.16145,0x70c39c36;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d0]
+{
+	[placement]
+	{
+	  q orientation = 0,7.15256e-007,0,1;
+	  p position = -1.72768,-0.887296,-2.73208,0x70c39c36;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d1]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 4.13456,-18.4621,-5.25157,0x4294cbb0;
+	}
+}
+[t:ann_r06_krakbone,n:0x008001d2]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707106;
+	  p position = 2.69615,-18.3765,-5.59416,0x4294cbb0;
+	}
+}
+[t:ann_r06_npc_zaurask_generic_1,n:0x00800211]
+{
+	[conversation]
+	{
+		[conversations]
+		{
+			* = zaurask_1;
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.923879,0,-0.382684;
+	  p position = 1.03946,-0.75,0.215691,0x57d4ca23;
+	}
+}
+[t:ann_r06_npc_zaurask_generic_2,n:0x0080022e]
+{
+	[conversation]
+	{
+		[conversations]
+		{
+			* = zaurask_informative;
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,5.62344e-007,0,1;
+	  p position = -0.344112,0,-0.306732,0x120a165b;
+	}
+}
+[t:ann_r06_npc_zaurask_shop,n:0x0080022f]
+{
+	[conversation]
+	{
+		[conversations]
+		{
+			* = shop;
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,0.382684,0,0.923879;
+	  p position = -1.3885,-1.35,0.155121,0xa14b7a19;
+	}
+}
+[t:ann_r06_zombie_bloated,n:0x00800258]
+{
+	[placement]
+	{
+	  p position = -2.46716,0.843351,1.13456,0xaa5309d4;
+	}
+}

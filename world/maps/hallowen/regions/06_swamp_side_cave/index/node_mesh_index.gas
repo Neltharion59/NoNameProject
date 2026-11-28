@@ -1,0 +1,35 @@
+[node_mesh_index]
+{
+	0x0090053f = t_xxx_cnr_04-ccav;
+	0x00900545 = t_xxx_cnr_24-ccav;
+	0x00900546 = t_xxx_cnr_24-cnvx;
+	0x009006a5 = t_xxx_flr_04x04-v0;
+	0x009006a9 = t_xxx_flr_04x08-v0;
+	0x009006aa = t_xxx_flr_08x08-v0;
+	0x009006f1 = t_xxx_flr_stalagmite-4h;
+	0x009006f2 = t_xxx_flr_stalagmite-4i;
+	0x009006f3 = t_xxx_flr_stalagmite-4j;
+	0x009006f4 = t_xxx_flr_stalagmite-4k;
+	0x009006f5 = t_xxx_flr_stalagmite-4l;
+	0x009006f9 = t_xxx_flr_stalagmite-8d;
+	0x009006fa = t_xxx_flr_stalagmite-8e;
+	0x009006fb = t_xxx_flr_stalagmite-8f;
+	0x0090071b = t_xxx_hal_cave-base-a;
+	0x0090071c = t_xxx_hal_cave-sides-a;
+	0x0090071d = t_xxx_hal_cave-top-a;
+	0x0090071f = t_xxx_hal_cnr-ccav;
+	0x0090072b = t_xxx_hal_thck;
+	0x009009fa = t_xxx_wal_04-thck;
+	0x00900a31 = t_xxx_wal_24-diag-thick-l;
+	0x00900a32 = t_xxx_wal_24-diag-thick-r;
+	0x00900a33 = t_xxx_wal_24-diag-thin-l;
+	0x00900a34 = t_xxx_wal_24-diag-thin-r;
+	0x00900a35 = t_xxx_wal_24-thck;
+	0x00900a36 = t_xxx_wal_24-thin;
+	0x00900a51 = t_xxx_wal_cave-24-base;
+	0x00900a52 = t_xxx_wal_cave-24-sides;
+	0x00900a53 = t_xxx_wal_cave-24-top;
+	0x00900a66 = t_xxx_wal_cave-split-24-back-base-tx;
+	0x00900a6a = t_xxx_wal_cave-split-24-back-sides;
+	0x00900a6c = t_xxx_wal_cave-split-24-back-top;
+}

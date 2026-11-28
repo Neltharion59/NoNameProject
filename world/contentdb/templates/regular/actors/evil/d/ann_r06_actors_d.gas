@@ -1,0 +1,933 @@
+[t:template,n:ann_r06_zombie_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_base";
+	specializes = base_zombie;
+	[actor]
+	{
+		[skills]
+		{
+			strength =  	12,0;
+			dexterity =  	7,0;
+			intelligence =  3,0;
+
+			melee =  		9,0;
+			ranged =  		9,0;
+			combat_magic =  9,0;
+			nature_magic =  9,0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 316;
+		life = 316;
+		max_life = 316;
+		mana = 100;
+		max_mana = 100;
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 24;
+		damage_min = 15;
+	}
+	[defend] { defense=40; }
+}
+
+[t:template,n:ann_r06_zombie_physical_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_base";
+	specializes = ann_r06_zombie_base;
+	[common] { screen_name="Zombie Combatant"; }
+   	[inventory]
+	{
+    	[pcontent]
+		{
+            [oneof*]
+            {
+                [all*]
+                {
+                    chance = 0.20;
+                    [oneof*]
+                    {
+                        es_weapon_hand = sd_g_c_gl_1h_avg;
+                        es_weapon_hand = ax_g_c_1h1b_avg;
+                        es_weapon_hand = #mace/20-50;
+                        es_weapon_hand = hm_g_c_1h1m_avg;
+                        es_weapon_hand = blacksmith_hammer;
+                        es_weapon_hand = torch_small;
+                        es_weapon_hand = meat_bone;
+                    }
+                    [oneof*]
+                    {
+                        es_shield_hand = #shield/30-90;
+                    }
+                }
+                [oneof*]
+                {
+                    chance = 0.10;
+                    es_shield_hand = rock_krug;
+                }
+                [oneof*]
+                {
+                    chance = 0.20;
+                    es_weapon_hand = #melee/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.02;
+                    es_weapon_hand = #melee/-rare(1)/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.01;
+                    es_weapon_hand = #melee/-unique(2)/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.20;
+                    es_shield_hand = #ranged/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.02;
+                    es_shield_hand = #ranged/-rare(1)/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.01;
+                    es_shield_hand = #ranged/-unique(2)/20-50;
+                }
+            }
+			[oneof*]
+			{
+				[oneof*]
+				{
+				   chance = 0.05;
+				   il_main = potion_health_medium;
+				   il_main = potion_mana_medium;
+				}
+				[all*]
+				{
+       				chance = 0.02;
+	                il_main = #spell/12-18;
+				}
+				[oneof*]
+				{
+					chance = 0.2;
+					il_main = #armor/34-80;
+				}
+				[oneof*]
+				{
+	                   chance = 0.004;
+	                   il_main = #armor/-rare(1)/60-120;
+                       il_main = #*/-rare(1)/40-50;
+                }
+				[oneof*]
+				{
+                       chance = 0.002;
+	                   il_main = #armor/-unique(2)/60-120;
+                       il_main = #*/-unique(2)/40-50;
+	            }
+
+				[gold*]
+				{
+					chance = 0.15;
+					max = 271;
+					min = 150;
+				}
+			}
+		}
+	}
+    [mind]
+    {
+        actor_weapon_preference = WP_RANGED;
+        actor_auto_uses_stored_items = true;
+        actor_auto_switches_to_melee = true;
+        actor_auto_switches_to_ranged = true;
+        actor_auto_switches_to_karate = true;
+    }
+}
+[t:template,n:ann_r06_zombie_physical_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_01";
+	specializes = ann_r06_zombie_physical_base;
+}
+[t:template,n:ann_r06_zombie_physical_02]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_02";
+	specializes = ann_r06_zombie_physical_base;
+    [aspect]
+    {
+		[textures] { 0=b_c_edm_zo-02; }
+    }
+}
+[t:template,n:ann_r06_zombie_physical_03]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_03";
+	specializes = ann_r06_zombie_physical_base;
+    [aspect]
+    {
+		model = m_c_edm_zo_pos_2;
+		[textures] { 0=b_c_edm_zo-03; }
+    }
+	[mind]
+	{
+		jat_attack_object_melee 			= world\ai\jobs\common\job_attack_object_melee.skrit
+			?run_chance 					= 1.0;
+	}
+}
+[t:template,n:ann_r06_zombie_physical_04]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_physical_04";
+	specializes = ann_r06_zombie_physical_base;
+    [aspect]
+    {
+		model = m_c_edm_zo_pos_3;
+		[textures] { 0=b_c_edm_zo-04; }
+    }
+}
+
+[t:template,n:ann_r06_zombie_magic_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_magic_base";
+	specializes = ann_r06_zombie_base;
+	[common] { screen_name="Zombie Magus"; }
+   	[inventory]
+	{
+		selected_active_location = il_spell_1;
+    	[pcontent]
+		{
+            [oneof*]
+            {
+                [all*]
+                {
+                    il_spell_1 = ann_r05_spell_zombie_fireskull;
+                    il_spell_2 = ann_r05_spell_zombie_fireskull_orb;
+                }
+                [all*]
+                {
+                    il_spell_1 = ann_r06_spell_zombie_firespray;
+                    il_spell_2 = ann_r06_spell_zombie_firespray_orb;
+                }
+                [all*]
+                {
+                    il_spell_1 = ann_r06_spell_zombie_spark;
+                    il_spell_2 = ann_r06_spell_zombie_spark_orb;
+                }
+                [all*]
+                {
+                    il_spell_1 = ann_r06_spell_zombie_dancing_zap;
+                    il_spell_2 = ann_r06_spell_zombie_ice_storm;
+                }
+            }
+            [oneof*]
+            {
+                [oneof*]
+                {
+                    chance = 0.20;
+                    es_weapon_hand = #staff/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.10;
+                    es_weapon_hand = #staff/-mod(1)/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.02;
+                    es_weapon_hand = #staff/-rare(1)/20-50;
+                }
+                [oneof*]
+                {
+                    chance = 0.01;
+                    es_weapon_hand = #staff/-unique(2)/20-50;
+                }
+            }
+			[oneof*]
+			{
+				[oneof*]
+				{
+				   chance = 0.05;
+				   il_main = potion_health_medium;
+				   il_main = potion_mana_medium;
+				}
+				[all*]
+				{
+       				chance = 0.02;
+	                il_main = #spell/12-18;
+				}
+				[oneof*]
+				{
+					chance = 0.2;
+					il_main = #armor/34-80;
+				}
+				[oneof*]
+				{
+	                   chance = 0.004;
+	                   il_main = #armor/-rare(1)/60-120;
+                       il_main = #*/-rare(1)/40-50;
+                }
+				[oneof*]
+				{
+                       chance = 0.002;
+	                   il_main = #armor/-unique(2)/60-120;
+                       il_main = #*/-unique(2)/40-50;
+	            }
+
+				[gold*]
+				{
+					chance = 0.15;
+					max = 271;
+					min = 150;
+				}
+			}
+		}
+	}
+    [mind]
+    {
+        actor_weapon_preference = WP_MAGIC;
+        actor_auto_switches_to_magic= true;
+        actor_auto_switches_to_melee= false;
+        actor_auto_switches_to_karate = false;
+
+        jat_cast 						= world\ai\jobs\common\job_cast.skrit
+			?rand_spell					= true;
+    }
+}
+[t:template,n:ann_r06_zombie_magic_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_magic_01";
+	specializes = ann_r06_zombie_magic_base;
+}
+[t:template,n:ann_r06_zombie_magic_02]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_magic_02";
+	specializes = ann_r06_zombie_magic_base;
+    [aspect]
+    {
+		[textures] { 0=b_c_edm_zo-02; }
+    }
+}
+[t:template,n:ann_r06_zombie_magic_03]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_magic_03";
+	specializes = ann_r06_zombie_magic_base;
+    [aspect]
+    {
+		model = m_c_edm_zo_pos_2;
+		[textures] { 0=b_c_edm_zo-03; }
+    }
+	[mind]
+	{
+		jat_attack_object_melee 			= world\ai\jobs\common\job_attack_object_melee.skrit
+			?run_chance 					= 1.0;
+	}
+}
+[t:template,n:ann_r06_zombie_magic_04]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_magic_04";
+	specializes = ann_r06_zombie_magic_base;
+    [aspect]
+    {
+		model = m_c_edm_zo_pos_3;
+		[textures] { 0=b_c_edm_zo-04; }
+    }
+}
+
+[t:template,n:ann_r06_zombie_goo_walker]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_goo_walker";
+	specializes = base_goo_walker;
+	[aspect]
+	{
+		experience_value = 316;
+		life = 316;
+		mana = 6;
+		max_life = 316;
+		max_mana = 6;
+		textures:0 = b_c_edm_zo-06;
+	}
+   	[inventory]
+	{
+		selected_active_location = il_active_primary_spell;
+		[other] { il_active_primary_spell=ann_r06_spell_zombie_flesh; }
+    	[pcontent]
+		{
+			[oneof*]
+			{
+				[oneof*]
+				{
+				   chance = 0.05;
+				   il_main = potion_health_medium;
+				   il_main = potion_mana_medium;
+				}
+				[all*]
+				{
+       				chance = 0.02;
+	                il_main = #spell/12-18;
+				}
+				[oneof*]
+				{
+					chance = 0.2;
+					il_main = #armor/34-80;
+				}
+				[oneof*]
+				{
+	                   chance = 0.004;
+	                   il_main = #armor/-rare(1)/60-120;
+                       il_main = #*/-rare(1)/40-50;
+                }
+				[oneof*]
+				{
+                       chance = 0.002;
+	                   il_main = #armor/-unique(2)/60-120;
+                       il_main = #*/-unique(2)/40-50;
+	            }
+
+				[gold*]
+				{
+					chance = 0.15;
+					max = 271;
+					min = 150;
+				}
+			}
+		}
+	}
+}
+[t:template,n:ann_r06_zombie_goo_walker_boss_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_goo_walker_boss_01";
+	specializes = base_goo_walker;
+	[aspect]
+	{
+		experience_value = 900;
+		life = 700;
+		mana = 60;
+		max_life = 700;
+		max_mana = 60;
+        scale_base = 1.20;
+		textures:0 = b_c_edm_zo-06;
+	}
+	[common]
+	{
+		screen_name="Flesh Pelter";
+		membership = monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+		[template_triggers]
+		{
+			[*]
+			{
+				condition* 	= receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* 	= call_sfx_script("unique_ray_red(sgx)");
+				action* 	= call_sfx_script("unique_light_red(sgx)");
+			}
+		}
+	}
+   	[inventory]
+	{
+		selected_active_location = il_active_primary_spell;
+		[other] { il_active_primary_spell=ann_r06_spell_zombie_flesh_multi; }
+    	[pcontent]
+		{
+			[oneof*]
+			{
+				[oneof*]
+				{
+				   il_main = potion_health_medium;
+				   il_main = potion_mana_medium;
+				}
+				[all*]
+				{
+       				chance = 0.10;
+	                il_main = #spell/12-18;
+				}
+				[oneof*]
+				{
+					il_main = #armor/34-80;
+				}
+				[oneof*]
+                {
+                    il_main = #armor/-rare(1)/60-120;
+                    il_main = #*/-rare(1)/40-50;
+                }
+				[oneof*]
+                {
+                    chance = 0.20;
+                    il_main = #armor/-unique(2)/60-120;
+                    il_main = #*/-unique(2)/40-50;
+	            }
+
+				[gold*]
+				{
+					max = 400;
+					min = 190;
+				}
+			}
+		}
+	}
+}
+
+[t:template,n:ann_r06_zombie_bloated]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_zombie_bloated";
+	specializes = actor_evil;
+	[actor]
+	{
+		[skills]
+		{
+			strength =  	20,0;
+			dexterity =  	7,0;
+			intelligence =  3,0;
+
+			melee =  		13, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 900;
+		life = 917;
+		max_life = 917;
+		mana = 5;
+		max_mana = 5;
+
+		model = m_c_gbn_bs_pos_1;
+		[textures]	{0=b_c_edm_mj_lyottia_01;}
+		[voice]
+		{
+			[die] 			{ priority = high;	* = s_e_die_dead_SED;			}
+			[enemy_spotted] { priority = high;	* = s_e_call_zombie_ground_SED;	}
+			[hit_critical]	{ priority = low;	* = s_e_hit_dead_SED;			}
+			[hit_glance]	{ priority = low;	* = s_e_hit_dead_SED;			}
+			[hit_solid]		{ priority = low;	* = s_e_hit_dead_SED;			}
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 60;
+		damage_min = 44;
+	}
+	[body]
+	{
+		avg_move_velocity = 2.770000;
+		[bone_translator]
+		{
+			body_anterior = bip01_head;
+			body_mid = bip01_spine1;
+			body_posterior = bip01_pelvis;
+			kill_bone = Bip01_Spine1;
+			shield_bone = shield_grip;
+			weapon_bone = weapon_grip;
+		}
+
+		[weapon_scales]
+		{
+			as_single_melee	= 1.35, 1.35, 1.35;
+		}
+
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_edm_mj_fs;
+			[chore_attack]
+			{
+				chore_stances = 1;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00 = at;
+					01 = at-02;
+				}
+			}
+			[chore_default]
+			{
+				chore_stances = 1;
+				skrit = infinite_loop;
+				[anim_files] { 00=ds; }
+			}
+			[chore_die]
+			{
+				chore_stances = 1;
+				skrit = select_transition;
+				[anim_files] { 00=di; }
+			}
+			[chore_fidget]
+			{
+				chore_stances = 1;
+				skrit = select_fidget;
+				[anim_files] { 00=dsf; }
+			}
+			[chore_walk]
+			{
+				chore_stances = 1;
+				skrit = select_walk;
+				[anim_files] { 00=wl; }
+			}
+			[chore_misc]
+			{
+				chore_stances = ignore;
+				skrit = select_transition;
+				[anim_files]
+				{
+					talk = a_c_edm_mj_fs1_dsf-03;
+				}
+			}
+		}
+	}
+	[common]
+	{
+		screen_name="Bloated corpse";
+		membership=monster;
+	}
+	[conversation] { }
+	[defend] { defense=40; }
+	[inventory]
+	{
+    	[pcontent]
+		{
+            [all*]
+            {
+                chance = 0.33;
+                [oneof*]
+                {
+                    es_weapon_hand = sd_g_c_gl_1h_avg;
+                    es_weapon_hand = ax_g_c_1h1b_avg;
+                    es_weapon_hand = #mace/20-50;
+                    es_weapon_hand = hm_g_c_1h1m_avg;
+                    es_weapon_hand = blacksmith_hammer;
+                    es_weapon_hand = torch_small;
+                    es_weapon_hand = meat_bone;
+                }
+                [oneof*]
+                {
+                    chance = 0.50;
+                    es_shield_hand = #shield/30-90;
+                }
+            }
+			[oneof*]
+			{
+				[oneof*]
+				{
+				   chance = 0.125;
+				   il_main = potion_health_medium;
+				   il_main = potion_mana_medium;
+				}
+				[all*]
+				{
+       				chance = 0.06;
+	                il_main = #spell/12-18;
+				}
+				[oneof*]
+				{
+					chance = 0.40;
+					il_main = #armor/34-80;
+				}
+				[oneof*]
+				{
+	                   chance = 0.012;
+	                   il_main = #armor/-rare(1)/60-120;
+                       il_main = #*/-rare(1)/40-50;
+                }
+				[oneof*]
+				{
+                       chance = 0.006;
+	                   il_main = #armor/-unique(2)/60-120;
+                       il_main = #*/-unique(2)/40-50;
+	            }
+
+				[gold*]
+				{
+					chance = 0.30;
+					max = 271;
+					min = 150;
+				}
+			}
+        }
+	}
+	[mind]
+	{
+		jat_fidget = world\ai\jobs\common\job_fidget.skrit;
+
+		melee_engage_range = 16;
+		personal_space_range = 0.7;
+		ranged_engage_range = 16.0;
+		sight_range = 16.0;
+	}
+}
+
+[t:template,n:ann_r06_spore]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_spore";
+	specializes = base_fury;
+	[actor]
+	{
+		[skills]
+		{
+			strength =  	2, 0;
+			intelligence =  2, 0;
+			dexterity =  	2, 0;
+
+			melee =  		7, 0;
+			combat_magic = 	7, 0;
+			nature_magic = 	7, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 8;
+		life = 7;
+		max_life = 7;
+		max_mana = 4;
+		mana = 4;
+		scale_base = 0.10;
+	}
+	[attack]
+	{
+		area_damage_radius = 3.25;
+		attack_range = 0.5;
+		damage_max = 18;
+		damage_min = 13;
+	}
+	[body]
+	{
+		avg_move_velocity = 4.0000;
+	}
+	[common] { screen_name="Volatile Spore"; }
+	[defend] { defense=1; }
+	[physics]
+	{
+		break_effect = ann_effect_r02_spore_explode;
+		damage_all = true;
+		explode_when_killed = true;
+		explosion_magnitude = 2.25;
+		gib_gore_good = true;
+		[break_particulate]
+		{
+		}
+	}
+	[mind]
+	{
+		jat_attack_object_melee = world\ai\jobs\common\job_attack_object_suicide_bomb.skrit;
+	}
+}
+
+[t:template,n:ann_r06_base_pupod]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_base_pupod";
+	specializes = actor_evil;
+	[actor]
+	{
+		[skills]
+		{
+			strength =  	1, 0;
+			dexterity =  	1, 0;
+			intelligence =  3, 0;
+
+			combat_magic =  		12,  0;
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 75;
+		damage_min = 50;
+        area_damage_radius = 4.25;
+	}
+	[body]
+	{
+		initial_chore = chore_default;
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_edm_pu_fs0;
+			[chore_attack]
+			{
+				skrit = select_attack;
+				[anim_files]
+				{
+					00 = dsf;
+				}
+			}
+			[chore_default]
+			{
+				skrit = random_infinite_loop;
+				[anim_files]
+				{
+					00 = dsf;
+				}
+			}
+			[chore_magic]
+			{
+				skrit = select_attack;
+				[anim_files]
+				{
+					00 = dsf;
+				}
+			}
+		}
+	}
+    [common]
+    {
+        membership = monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+	}
+    [mind]
+    {
+		actor_weapon_preference              = WP_MAGIC;
+		actor_auto_switches_to_magic         = true;
+
+        sight_range = 16.0;
+    }
+	[physics]
+	{
+		break_effect = ann_effect_pupod_explosion;
+		damage_all = true;
+		explode_when_killed = true;
+		explosion_magnitude = 4.25;
+		gib_gore_good = true;
+		[break_particulate]
+		{
+		}
+	}
+}
+[t:template,n:ann_r06_pupod_spawner]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_pupod_spawner";
+	specializes = base_pupod;
+	[aspect]
+    {
+		experience_value = 500;
+		life = 517;
+		max_life = 517;
+		mana = 20;
+		max_mana = 20;
+
+        model=m_c_edm_pu_pos_1;
+    }
+	[common] { screen_name="Spore Pod"; }
+	[dsx_krakbone_spawn_monitor]
+	{
+		meleeTemplate = "ann_r06_spore";
+		rangedTemplate = "ann_r06_spore";
+		summonRatio1to2 = 0.75;
+		maxTotalSummons = 8;
+		maxSummons = 3;
+		summonEffect = "dust_explosion_small":
+		initialDelay = 1;
+		waitInterval = 2;
+	}
+    [mind]
+    {
+        actor_may_attack = false;
+    }
+}
+[t:template,n:ann_r06_pupod_pestilence]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_pupod_pestilence";
+	specializes = base_pupod;
+	[aspect]
+    {
+		experience_value = 400;
+		life = 451;
+		max_life = 451;
+		mana = 200;
+		max_mana = 200;
+
+        model=m_c_edm_pu_pos_2;
+    }
+	[common] { screen_name="Gaseous Pod"; }
+	[inventory]
+	{
+		selected_active_location = il_active_primary_spell;
+		[other]
+		{
+			il_spell_1 = ann_r06_spell_pupod_pestilence;
+			il_spell_2 = ann_r06_spell_pupod_pestilence;
+			il_spell_3 = ann_r06_spell_pupod_acid_gas;
+		}
+	}
+    [mind]
+	{
+		actor_weapon_preference     = wp_magic;
+		actor_auto_switches_to_magic     = true;
+
+        jat_cast 						= world\ai\jobs\common\job_cast.skrit
+			?rand_spell					= true;
+	}
+}
+
+[t:template,n:ann_r06_krakbone]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r06_krakbone";
+	specializes = dsx_lesser_krakbone_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 		= 20, 0;
+			intelligence 	= 20, 0;
+			dexterity 		= 20, 0;
+			
+			melee 			= 12, 0;
+			combat_magic   	= 12, 0;
+		}
+	}
+	[aspect]
+	{
+		scale_base 		 = 0.3;
+		experience_value = 500;
+		life             = 333;
+		max_life         = 333;
+		mana             = 200;
+		max_mana         = 200;
+		material = flesh;
+		[voice]
+		{
+			[die]			{ priority = high;	* = s_e_die_krakbone_lesser_SED;		}
+			[enemy_spotted]	{ priority = high;  * = s_e_call_krakbone_lesser_SED; }
+		}
+	}
+	[attack]	
+	{
+		attack_range 	= 0.5;
+		damage_max 		= 33;
+		damage_min 		= 26;
+	}
+	[common]
+	{
+		screen_name = "Krakbone";
+		membership = monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+	}
+	[defend] { defense = 75; }
+
+	[inventory]
+	{
+		selected_active_location = il_active_primary_spell;
+		[other]
+		{
+			il_active_primary_spell = ann_r06_spell_krakbone_spit; 
+		}
+    }  
+	[mind]
+	{
+		actor_weapon_preference              = WP_MAGIC;
+		actor_auto_switches_to_magic         = true;
+	}
+}

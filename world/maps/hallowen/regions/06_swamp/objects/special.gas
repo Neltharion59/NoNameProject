@@ -1,0 +1,45 @@
+[t:use_point,n:0x00800245]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 1.22076,-0.801539,-2.81846,0x57d4ca23;
+	}
+}
+[t:use_point,n:0x00800246]
+{
+	[placement]
+	{
+	  p position = 1.35852,-0.75,-1.05521,0x57d4ca23;
+	}
+}
+[t:use_point,n:0x00800247]
+{
+	[placement]
+	{
+	  p position = 0.845001,-1.54753,-3.59506,0x2b94b4da;
+	}
+}
+[t:use_point,n:0x00800248]
+{
+	[placement]
+	{
+	  p position = 0.831238,-1.25,-1.49504,0x2b94b4da;
+	}
+}
+[t:use_point,n:0x00800249]
+{
+	[placement]
+	{
+	  q orientation = 0,-0.199368,0,-0.979925;
+	  p position = 2.20186,-1.35,0.643188,0xa14b7a19;
+	}
+}
+[t:use_point,n:0x0080024a]
+{
+	[placement]
+	{
+	  q orientation = 0,0.979925,0,-0.199368;
+	  p position = 3.79661,-1.59034,0.0220337,0xa14b7a19;
+	}
+}

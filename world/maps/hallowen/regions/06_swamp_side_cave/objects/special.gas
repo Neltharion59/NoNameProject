@@ -1,0 +1,36 @@
+[t:blocking_object,n:0x00900000]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.33;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,0.382683;
+	  p position = 1.99492,-12,0.612408,0x5ac45ebf;
+	}
+}
+[t:blocking_object,n:0x00900001]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.33;
+	}
+	[placement]
+	{
+	  q orientation = 1.49165e-008,1,-2.20498e-008,-3.03163e-009;
+	  p position = 3.07247,2,1.76,0x190e396c;
+	}
+}
+[t:blocking_object,n:0x00900002]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.33;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = 2.7485,2,1.89494,0x033435df;
+	}
+}
