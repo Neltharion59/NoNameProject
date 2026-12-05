@@ -23,9 +23,24 @@ TREE = M_C_EBB , Evil_B_Bosses    , "Evil B Bosses"
 TREE = M_C_EBB_001	, 001	, "001"
 
 
-# Taxabani familiar
+# Familiars
 TREE = A_C_XEAM		, x_Evil_A_Monsters	, "DS2X Evil A Monsters"
+TREE = A_C_XEAM_005	, 005	, "005", FS0, FS7
 TREE = A_C_XEAM_006	, 006 	, "006", FS0, FS7
 TREE = B_C_XEAM		,	x_Evil_A_Monsters	, "DS2X Evil A Monsters"
 TREE = M_C_XEAM		,	x_Evil_A_Monsters	, "DS2X Evil A Monsters"
+TREE = M_C_XEAM_005	,	005					, "005"
 TREE = M_C_XEAM_006	,	006					, "006"
+
+# Bound Monsters
+TREE = A_C_XEDM		, x_Evil_D_Monsters	, "DS2X Evil D Monsters"
+TREE = A_C_XEDM_080	, 080	, "080", FS0, FS3
+TREE = A_C_XEDM_080	, 082	, "082", FS0, FS5
+TREE = A_C_XEDM_091	, 091	, "091", FS0, FS7
+TREE = A_C_XEDM_098	, 098	, "098", FS0
+TREE = B_C_XEDM		,	x_Evil_D_Monsters	, "DS2X Evil D Monsters"
+TREE = M_C_XEDM		,	x_Evil_D_Monsters	, "DS2X Evil D Monsters"
+TREE = M_C_XEDM_080	,	080					, "080"
+TREE = M_C_XEDM_082	,	082					, "082"
+TREE = M_C_XEDM_091	,	091					, "091"
+TREE = M_C_XEDM_098	,	098					, "098"
