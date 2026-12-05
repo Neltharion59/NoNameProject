@@ -1,0 +1,536 @@
+[t:template,n:ann_r08_crawler]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r08_crawler";
+	specializes = base_dungeon_crawler;
+	[actor]
+	{
+		[skills]
+		{
+			strength =  		14, 0;
+			intelligence =  	6, 0;
+			dexterity =  		6, 0;
+			melee =  			21, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 3000;
+		life = 1300;
+		max_life = 1300;
+		mana = 13;
+        max_mana = 13;
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 140;
+		damage_min = 127;
+	}
+	[common] { screen_name="Grave Crawler"; }
+	[defend] { defense=100; }
+   	[inventory]
+	{
+    	[pcontent]
+		{
+			[oneof*]
+			{
+				chance = 0.015;
+				il_main = #weapon/45-90;
+                il_main = #armor/80-188;
+			}
+            [oneof*]
+            {
+	            chance = 0.004;
+	            il_main = #weapon/-rare(1)/45-90;
+	            il_main = #armor/-rare(1)/80-188;
+                il_main = #*/-rare(1)/45-90;
+            }
+			[oneof*]
+				{
+            	chance = 0.002;
+	            il_main = #weapon/-unique(2)/45-90;
+	            il_main = #armor/-unique(2)/80-188;
+                il_main = #*/-unique(2)/45-90;
+	        }
+		}
+	}
+}
+[t:template,n:ann_r08_googore_grub_base]
+{
+    category_name = "1W_evil_d";
+	doc = "ann_r08_googore_grub_base";
+	specializes = actor_evil;
+	[actor]
+	{
+		race	= other;
+
+		[skills]
+		{
+			strength =  	8, 0;
+			dexterity =  	6, 0;
+			intelligence =  3, 0;
+			melee =  		17, 0;
+		}
+	}
+	[aspect]
+	{
+		model			= m_c_edm_gb_pos_1;
+		experience_value	= 200;
+		life				= 400;
+		max_life			= 400;
+		mana = 6;
+        max_mana = 6;
+        [voice]
+		{
+			[die] { * = s_e_die_googore_grub; }
+		}
+	}
+	[attack]
+	{
+		damage_min		= 92;
+		damage_max		= 84;
+		attack_range	= 0.5;
+	}
+
+	[body]
+	{
+		avg_move_velocity = .65;
+        [bone_translator]
+		{
+			 kill_bone			= bone01;
+			 weapon_bone		= spine_1;
+			 shield_bone		= spine_1;
+			 body_anterior		= spine_1;
+			 body_mid			= spine_3;
+			 body_posterior		= spine_5;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_edm_gb_fs;
+
+			[chore_attack]
+			{
+				skrit = select_attack;
+				chore_stances = 0;
+
+				anim_files:00 = at;
+				anim_files:01 = at-02;
+			}
+
+			[chore_die]
+			{
+				skrit = select_transition;
+				chore_stances = 0;
+
+				anim_files:00 = di;
+			}
+
+			[chore_default]
+			{
+				skrit = infinite_loop;
+				chore_stances = 0;
+
+				anim_files:00 = dfs;
+			}
+
+			[chore_fidget]
+			{
+				skrit = select_fidget;
+				chore_stances = 0;
+
+				anim_files:00 = dff;
+				anim_files:01 = dff-02;
+			}
+
+			[chore_walk]
+			{
+				skrit = select_walk;
+				chore_stances = 0;
+
+				anim_files:00 = wl;
+				anim_files:01 = wl-02;
+			}
+		}
+	}
+	[common] { screen_name = "Flesh-Eating Maggot"; }
+	[defend] { defense=50; }
+	[mind]
+	{
+		jat_fidget	= world\ai\jobs\common\job_fidget.skrit;
+		
+		melee_engage_range  	= 14;
+		personal_space_range	= 0.7;
+		ranged_engage_range 	= 14.0;
+		sight_range				= 14.0;
+	}
+	[physics]
+	{
+		explode_when_killed = true;
+		break_effect = blood_mist;
+		break_sound = s_e_meat_explosion;
+		[break_particulate]
+		{
+			frag_glb_googore_grub_01 = 1;
+			frag_glb_googore_grub_02 = 1;
+			frag_glb_googore_grub_03 = 1;
+			frag_glb_googore_grub_04 = 1;
+			frag_glb_googore_grub_05 = 1;
+		}
+	}
+}
+[t:template,n:ann_r08_googore_grub]
+{
+    category_name = "1W_evil_d";
+	doc = "ann_r08_googore_grub";
+	specializes = ann_r08_googore_grub_base;
+}
+[t:template,n:ann_r08_googore_grub_exploding_base]
+{
+    category_name = "1W_evil_d";
+	doc = "ann_r08_googore_grub_exploding_base";
+	specializes = ann_r08_googore_grub_base;
+	[attack]
+	{
+		area_damage_radius = 4.25;
+		attack_range = 0.5;
+	}
+    [physics]
+    {
+        break_effect = ann_effect_grub_explosion;
+		break_sound = s_e_meat_explosion;
+		damage_all = true;
+		explode_when_killed = true;
+		explosion_magnitude = 4.25;
+		gib_gore_good = true;
+    }
+}
+[t:template,n:ann_r08_googore_grub_exploding_melee]
+{
+    category_name = "1W_evil_d";
+	doc = "ann_r08_googore_grub_exploding_melee";
+	specializes = ann_r08_googore_grub_exploding_base;
+}
+[t:template,n:ann_r08_googore_grub_exploding_suicidal]
+{
+    category_name = "1W_evil_d";
+	doc = "ann_r08_googore_grub_exploding_suicidal";
+	specializes = ann_r08_googore_grub_exploding_base;
+    [mind]
+    {
+        jat_attack_object_melee = world\ai\jobs\common\job_attack_object_suicide_bomb.skrit;
+    }
+}
+[t:template,n:ann_r08_shrack_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r08_shrack_base";
+	specializes = actor_evil;
+	[actor]
+	{
+		[skills]
+		{
+			strength = 		7, 0;
+			dexterity = 	13, 0;
+			intelligence = 	3, 0;
+			melee =  		17,  0;
+			combat_magic =  17,  0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 1500;
+		life = 412;
+		max_life = 412;
+		mana = 8;
+		max_mana = 8;
+		model = m_c_edm_shk_pos_1;
+		textures:0 = b_c_edm_zo-06;
+		[voice]
+		{
+			[die]			{ priority = high; * = s_e_die_shrack;  }
+			[hit_critical]	{ priority = low; * = s_e_hit_shrack_SED;  }
+			[hit_glance]	{ priority = low; * = s_e_hit_shrack_SED;  }
+			[hit_solid]		{ priority = low; * = s_e_hit_shrack_SED;  }
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 200;
+		damage_min = 180;
+	}
+	[body]
+	{
+		avg_move_velocity = 2.980000;
+        terrain_movement_permissions = lf_size2_mover;
+		[bone_translator]
+		{
+			body_anterior = bone01;
+			body_mid = bone01;
+			body_posterior = bone01;
+			kill_bone = bone01;
+			shield_bone = bone01;
+			weapon_bone = bone01;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_edm_shk_fs;
+			[chore_attack]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+				 	 00 = at;
+				 	 01 = at-02;
+				 }
+			}
+			[chore_default]
+			{
+				chore_stances = 0;
+				skrit = infinite_loop;
+				[anim_files] { 00=dfs; }
+			}
+			[chore_die]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files] { 00=di; }
+			}
+			[chore_fidget]
+			{
+				chore_stances = 0;
+				skrit = select_fidget;
+				[anim_files]
+				{
+					00 = dff;
+					01 = dff-02;
+				}
+			}
+			[chore_walk]
+			{
+				chore_stances = 0;
+				skrit = select_walk;
+				[anim_files] { 00=wl; }
+			}
+		}
+	}
+	[common] { screen_name="Fleshbuoyant"; }
+	[defend] { defense=120; }
+	[mind]
+	{
+		jat_fidget	= world\ai\jobs\common\job_fidget.skrit
+			?meander	= false
+			&still		= false;
+
+		melee_engage_range = 14;
+		personal_space_range = 0.7;
+		ranged_engage_range = 14.0;
+		sight_range = 14.0;
+        sight_origin_height	= 2.5;
+	}
+}
+[t:template,n:ann_r08_shrack_melee]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r08_shrack_melee";
+	specializes = ann_r08_shrack_base;
+}
+[t:template,n:ann_r08_shrack_acid]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r08_shrack_melee";
+	specializes = ann_r08_shrack_base;
+    [common]
+    {
+        screen_name = "Bile Spewer";
+    }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+			il_spell_1 = ann_r08_spell_googore_grub_gas;
+        }
+    }
+}
+[t:template,n:ann_r08_surgeon]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r08_surgeon";
+	specializes = actor_evil;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  30, 0;
+			dexterity 	 =  30, 0;
+			intelligence =  70, 0;
+            melee 		 =  25, 0;
+            combat_magic =  25, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 133000;
+		life = 12541;
+		max_life = 12541;
+		mana = 77000;
+		max_mana = 77000;
+		model = m_c_xebb_004_pos_1;
+		[voice]
+		{
+			[attack]			{ priority = low; * = s_e_ds2_rac_x_surgeon_cast1;	}
+			[break] 			{ priority = high; * = s_en_obj_monster_gib; }
+			[die]				{ priority = always; * = s_e_ds2_rac_x_surgeon_die; }
+			[enemy_spotted]		{ priority = always; * = s_e_ds2_gen_mcrm_sgt; }
+			[hit_critical]		{ priority = low; * = s_e_ds2_rac_x_surgeon_hit; }
+			[hit_glance]		{ priority = low; * = s_e_ds2_rac_x_surgeon_hit; }
+			[hit_solid]			{ priority = low; * = s_e_ds2_rac_x_surgeon_hit; }
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 93;
+		damage_min = 72;
+		reload_delay = 0.3;
+	}
+	[body]
+	{
+		min_move_velocity = 3.2;
+		avg_move_velocity = 3.7;
+		max_move_velocity = 5.0;
+		terrain_movement_permissions = lf_size4_mover; //Matt: need to keep surgeon in his arena.
+		[bone_translator]
+		{
+			body_anterior = Bip01_Gasbrain1;
+			body_mid = Bip01_Gasbrain1;
+			body_posterior = Bip01_Gasbrain2;
+			kill_bone = Bip01_Neck;
+			shield_bone = Bip01_LeftForearmFront;
+			weapon_bone = Bip01_RightBicepFront;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_xebb_004_fs;
+			[chore_default]
+			{
+				chore_stances = 0;
+				skrit = infinite_loop;
+				[anim_files]
+				{
+					00=dfs;
+				}
+			}
+			[chore_die]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files]
+				{
+					00=di;
+				}
+			}
+			[chore_fidget]
+			{
+				chore_stances = 0;
+				skrit = surgeon_fidget;
+				[anim_files]
+				{
+					00=dff;
+				}
+			}
+			[chore_magic]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=mg-01;
+					01=mg-02;
+					02=mg-03;
+					03=mg-04;
+				}
+				[anim_durations]
+				{
+					fs0 = 2.000;
+				}
+			}
+			[chore_walk]
+			{
+				chore_stances = 0;
+				skrit = select_walk;
+				[anim_files]
+				{
+					00=rl;
+				}
+			}
+			[chore_misc]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files]
+				{
+					sumn=mg-03;
+					heal=mg-04;
+				}
+			}
+			[chore_attack]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=mg-01;
+				}
+			}
+		}
+	}
+	[common]
+	{
+		membership=monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+		screen_name="Retillieon the Surgeon Familiar";
+        [template_triggers]
+		{
+			[*]
+			{
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* = call_sfx_script("unique_ray_red(sgx)");
+				action* = call_sfx_script("unique_light_red(sgx)");
+			}
+		}
+	}
+	[defend] { defense=400; }
+    [inventory]
+    {
+        selected_active_location = il_spell_1;
+		[other]
+		{
+			il_spell_1 = ann_r08_spell_surgeon_acid_circle;
+			il_spell_2 = ann_r08_spell_surgeon_pestilence_cloud_self;
+			il_spell_3 = ann_r08_spell_surgeon_acid_orb;
+			il_spell_4 = ann_r08_spell_surgeon_acid_cloud;
+		}
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+	[mind]
+	{
+		jat_cast 						= world\ai\jobs\common\job_cast.skrit
+			?rand_spell					= true;
+
+		melee_engage_range = 16.0;
+		personal_space_range = 0.7;
+		ranged_engage_range = 16.0;
+		sight_range = 16.0;
+	}
+}

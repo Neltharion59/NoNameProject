@@ -506,7 +506,7 @@
 		max_mana = 5;
 
 		model = m_c_gbn_bs_pos_1;
-		[textures]	{0=b_c_edm_mj_lyottia_01;}
+		[textures]	{0=b_c_edm_mj_bloated_corpse;}
 		[voice]
 		{
 			[die] 			{ priority = high;	* = s_e_die_dead_SED;			}
@@ -808,7 +808,7 @@
 {
 	category_name = "1W_evil_d";
 	doc = "ann_r06_pupod_spawner";
-	specializes = base_pupod;
+	specializes = ann_r06_base_pupod;
 	[aspect]
     {
 		experience_value = 500;
@@ -840,7 +840,7 @@
 {
 	category_name = "1W_evil_d";
 	doc = "ann_r06_pupod_pestilence";
-	specializes = base_pupod;
+	specializes = ann_r06_base_pupod;
 	[aspect]
     {
 		experience_value = 400;

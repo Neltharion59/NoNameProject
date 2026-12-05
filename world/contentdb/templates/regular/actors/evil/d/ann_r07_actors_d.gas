@@ -1,3 +1,186 @@
+[t:template,n:ann_r07_elemental_air]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_elemental_air";
+	specializes = dsx_elemental_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength =     20, 0;
+			intelligence = 20, 0;
+			dexterity =    20, 0;
+			melee =        20, 0;
+			nature_magic = 20, 0;
+			combat_magic = 20, 0;			
+		}
+	}
+	[aspect]
+	{
+		experience_value = 500;
+		life             = 700;
+		max_life         = 700;
+		mana             = 900;
+		max_mana         = 900;
+		model = m_c_edm_ae;
+		scale_multiplier = 1.5;
+		textures:0 = b_c_edm_ae-test;
+		[voice]
+		{
+
+			[attack]		{	* = s_e_attack_air_elemental_SED;	}			
+			[enemy_spotted]	{ priority = high; * = s_e_call_fury; }
+			[die]			{ priority = high;	* = s_e_die_boss_air_elemental;		}
+			[hit_critical]	{ priority = low;	* = s_e_hit_elemental_air_SED;		}
+			[hit_solid]		{ priority = low;	* = s_e_hit_elemental_air_SED;		}
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 130; 
+		damage_min = 100;
+	}
+	[body]
+	{
+		avg_move_velocity = 2.5;
+		[bone_translator]
+		{
+			body_anterior = bip01_head;
+			body_mid = bip01_spine2;
+			body_posterior = bip01_pelvis;
+			kill_bone = bip01_spine2;
+			shield_bone = shield_grip;
+			weapon_bone = weapon_grip;
+		}
+		[weapon_scales]
+		{
+			as_single_melee = 1.5, 1.5, 1.5;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_edm_ae_fs;
+			[chore_attack]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00 = at;
+				}
+			}
+			[chore_default]
+			{
+				chore_stances = 0;
+				skrit = infinite_loop;
+				[anim_files] { 00=ds; }
+			}
+			[chore_die]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files] { 00=di; }
+			}
+			[chore_fidget]
+			{
+				chore_stances = 0;
+				skrit = select_fidget;
+				[anim_files] { 00=dsf; }
+			}
+			[chore_magic]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files] 
+				{ 
+					00=mg; 
+				}
+			}
+			[chore_misc]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files]
+				{
+					slep = ds-02;
+					wake = rv;
+				}
+			}
+			[chore_walk]
+			{
+				chore_stances = 0;
+				skrit = select_walk;
+				[anim_files] { 00=wl; }
+			}
+		}	
+	}
+	[common]
+	{
+		screen_name = "Air Elemental"; //--
+		membership = monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+		[template_triggers]
+		{
+			[*]
+			{
+				action* = call_sfx_script("dsx_elemental_air");
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+			}
+			[*]
+			{
+				action* = call_sfx_script("dsx_elemental_air_die");
+				condition* = receive_world_message("WE_KILLED");
+				single_shot = true;
+			}
+			[*]
+			{
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* = call_sfx_script("unique_ray_cyan");
+			}
+		}
+	}
+	[defend] { defense = 200; }	
+	[effect_aftereffect]
+	{
+		effect=dsx_elemental_air_die2;
+		effectDelay=.25;
+
+		lifeSpan=6;
+	}
+	[inventory]
+	{
+		selected_active_location = il_active_primary_spell;
+		[other] { il_active_primary_spell=ann_r07_spell_air_elemental_blast; }
+
+	}
+	[mind]
+	{		
+		jat_startup			= world\ai\jobs\common\job_startup_reveal.skrit;
+		jat_die 						= world\ai\jobs\common\job_die_fade.skrit;
+		jat_brain = world\ai\jobs\common\brain_hero.skrit
+		?actor_joins_existing_party	= true;
+
+		jat_fidget	= world\ai\jobs\common\job_fidget.skrit;
+		jat_attack_object_melee	 		= world\ai\jobs\common\job_attack_object_melee.skrit
+			?persistence				= 0.0
+			&hit_multiple				= true;
+
+		on_enemy_entered_icz_switch_to_melee = true;
+
+		actor_weapon_preference		= WP_MAGIC;
+		actor_auto_switches_to_magic	= true;
+		actor_auto_switches_to_karate	= true;
+		actor_auto_switches_to_melee	= true;
+
+		sight_origin_height		= 1;
+		melee_engage_range 		= 7.0;
+		personal_space_range 		= 1.0;
+		ranged_engage_range 		= 14.0;
+		sight_range 			= 14.0;
+	}
+}
 [t:template,n:ann_r07_vodayk]
 {
 	category_name = "1W_evil_d";
@@ -15,7 +198,7 @@
 	}
 	[aspect]
 	{
-		experience_value = 4000;
+		experience_value = 6000;
 		life = 714;
 		max_life = 714;
 		mana = 70;
@@ -199,15 +382,14 @@
 			[attack]
 			{ 
 				priority = high;
-				* = s_mn_rac_x_bnd_hmn_mel_atk1;
-				* = s_mn_rac_x_bnd_hmn_mel_atk2;
-				* = s_mn_rac_x_bnd_hmn_mel_atk3;
+				* = s_e_ds2_rac_x_bnd_hmn_mel_atk1;
+				* = s_e_ds2_rac_x_bnd_hmn_mel_atk2;
+				* = s_e_ds2_rac_x_bnd_hmn_mel_atk3;
 			}
-			[break]			{ priority = high; * = s_en_obj_monster_gib; }
-			[die]			{ priority = high; * = s_mn_rac_x_bnd_hmn_mel_die; }
-			[enemy_spotted]	{ priority = high; * = s_mn_rac_x_bnd_hmn_mel_sgt; }
-			[hit_critical]	{ priority = low; * = s_mn_rac_x_bnd_hmn_mel_hit; }
-	        [move]			{ priority = low; * = s_mn_rac_x_bnd_hmn_mel_mve_lp; }
+			[die]			{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_mel_die; }
+			[enemy_spotted]	{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_mel_sgt; }
+			[hit_critical]	{ priority = low; * = s_e_ds2_rac_x_bnd_hmn_mel_hit; }
+	        [move]			{ priority = low; * = s_e_ds2_rac_x_bnd_hmn_mel_mve_lp; }
 		}
 	}
 	[attack]
@@ -344,6 +526,701 @@
         [equipment]
         {
             es_weapon_hand = st_g_c_b_avg;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+}
+[t:template,n:ann_r07_bound_human_melee_boss_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_melee_boss_01";
+	specializes = ann_r07_bound_human_melee_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  6, 0;
+			intelligence =  9, 0;
+			dexterity 	 =  9, 0;
+            melee 		 =  18, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 4000;
+		life = 1124;
+		max_life = 1124;
+		mana = 78;
+		max_mana = 78;
+		scale_base = 1.15;
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 60;
+		damage_min = 30;
+	}
+	[common]
+	{
+		screen_name="Bound Human Keener";
+		membership=monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+        [template_triggers]
+		{
+			[*]
+			{
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* = call_sfx_script("unique_ray_red(sgx)");
+				action* = call_sfx_script("unique_light_red(sgx)");
+			}
+		}
+	}
+	[defend] { defense=120; }
+    [inventory]
+    {
+        [equipment]
+        {
+            es_weapon_hand = st_g_c_b_avg;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+}
+[t:template,n:ann_r07_bound_human_ranged_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_ranged_base";
+	specializes = actor_evil;
+	[aspect]
+	{
+        material = leather;
+		model = m_c_xedm_091_pos_1;
+		[textures]
+		{
+			0 = b_c_xedm_091_01;
+			1 = b_c_xedm_091_02;
+		}
+		[voice]
+		{
+			[attack]		{priority = high; * = s_e_ds2_rac_x_bnd_hmn_rngd_atk1;}
+			[die]			{priority = high; * = s_e_ds2_rac_x_bnd_hmn_rngd_die;}
+			[enemy_spotted]	{priority = high; * = s_e_ds2_rac_x_bnd_hmn_rngd_sgt; }
+			[hit_critical]	{priority = low; * = s_e_ds2_rac_x_bnd_hmn_rngd_hit; }
+			[hit_glance]	{priority = low; * = s_e_ds2_rac_x_bnd_hmn_rngd_hit; }
+			[hit_solid]		{priority = low; * = s_e_ds2_rac_x_bnd_hmn_rngd_hit; }
+			[move]			{priority = low; * = s_e_ds2_rac_x_bnd_hmn_rngd_mve_lp; }
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 6;
+		damage_min = 3;
+	}
+	[body]
+	{
+		[bone_translator]
+		{
+			body_anterior = bip01_head;
+			body_mid = bip01_spine2;
+			body_posterior = bip01_pelvis;
+			kill_bone = bip01_spine3;
+			shield_bone = Bip01_L_Lo_Hand;
+			weapon_bone = Bip01_R_Lo_Hand;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_xedm_091_fs;
+			[chore_attack]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=at;
+					01=at-02;
+					02=at-03;
+				}
+				[anim_durations]
+				{
+					fs0 = 2.500;
+				}
+			}
+			[chore_default]
+			{
+				chore_stances = 0;
+				skrit = infinite_loop;
+				[anim_files]
+				{
+					00=dfs;
+				}
+			}
+			[chore_die]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files]
+				{
+					00=di;
+				}
+			}
+			[chore_fidget]
+			{
+				chore_stances = 0;
+				skrit = select_fidget;
+				[anim_files]
+				{
+					00=dff;
+					01=dff-02;
+				}
+			}
+			[chore_walk]
+			{
+				chore_stances = 0;
+				skrit = select_walk;
+				[anim_files]
+				{
+					00=wl;
+				}
+			}
+			[chore_magic]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					01=at-03;
+				}
+				[anim_durations]
+				{
+					fs0 = 2.500;
+				}
+			}
+		}
+	}
+	[common]
+	{
+		screen_name = "Bound Skiver";
+	}
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+			il_spell_1 = ann_r07_spell_bound_human_spike;
+        }
+	}
+	[mind]
+	{
+		melee_engage_range = 16.0;
+		personal_space_range = 0.7;
+		ranged_engage_range = 16.0;
+		sight_range = 16.0;
+	}
+}
+[t:template,n:ann_r07_bound_human_ranged]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_ranged";
+	specializes = ann_r07_bound_human_ranged_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  6, 0;
+			intelligence =  6, 0;
+			dexterity 	 =  6, 0;
+            ranged 		 =  16, 0;
+            combat_magic =  16, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 2000;
+		life = 507;
+		max_life = 507;
+		mana = 100;
+		max_mana = 100;
+	}
+	[common]
+	{
+		screen_name="Bound Skiver";
+	}
+	[defend] { defense=60; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+			il_spell_1 = ann_r07_spell_bound_human_spike;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+}
+[t:template,n:ann_r07_bound_human_ranged_boss_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_ranged_boss_01";
+	specializes = ann_r07_bound_human_ranged_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  6, 0;
+			intelligence =  12, 0;
+			dexterity 	 =  15, 0;
+            ranged 		 =  19, 0;
+            combat_magic =  19, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 4000;
+		life = 1012;
+		max_life = 1012;
+		mana = 200;
+		max_mana = 200;
+		scale_base = 1.15;
+	}
+	[common]
+	{
+		screen_name="Bound Spiker";
+		membership=monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+        [template_triggers]
+		{
+			[*]
+			{
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* = call_sfx_script("unique_ray_green(sgx)");
+				action* = call_sfx_script("unique_light_green(sgx)");
+			}
+		}
+	}
+	[defend] { defense=110; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+			il_spell_1 = ann_r07_spell_bound_human_spike_multi;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+}
+[t:template,n:ann_r07_bound_human_magic_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_magic_base";
+	specializes = actor_evil;
+	[aspect]
+	{
+        material = steel;
+		model = m_c_xedm_082_pos_01;
+		[textures]
+		{
+			0 = b_c_xedm_082-01-02;
+			1 = b_c_xedm_082-02-02;
+		}
+		[voice]
+		{
+			[die]			{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_mag_die;}
+			[enemy_spotted]	{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_mag_sgt; }
+			[hit_critical]	{ priority = low; * = s_e_ds2_rac_x_bnd_hmn_mag_hit; }
+	        [move]			{ priority = low; * = s_e_ds2_rac_x_bnd_hmn_mag_mve_lp; }
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 6;
+		damage_min = 3;
+	}
+	[body]
+	{
+		[bone_translator]
+		{
+			body_anterior = Bip01_Head;
+			body_mid = bip01_spine2;
+			body_posterior = bip01_pelvis;
+			kill_bone = bip01_spine2;
+			shield_bone = shield_grip;
+			weapon_bone = weapon_grip;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_xedm_082_fs;
+			[chore_attack]
+			{
+				chore_stances = 5;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=mg;
+				}
+				[anim_durations]
+				{
+					fs5 = 2.000;
+				}
+			}
+			[chore_default]
+			{
+				chore_stances = 5;
+				skrit = infinite_loop;
+				[anim_files]
+				{
+					00=dff;
+				}
+			}
+			[chore_die]
+			{
+				chore_stances = 5;
+				skrit = select_transition;
+				[anim_files]
+				{
+					00=di;
+				}
+			}
+			[chore_fidget]
+			{
+				chore_stances = 5;
+				skrit = select_fidget;
+				[anim_files]
+				{
+					00=dff;
+				}
+			}
+			[chore_magic]
+			{
+				chore_stances = 5;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=mg;
+					01=mg-02;
+					02=mg-03;
+				}
+				[anim_durations]
+				{
+					fs5 = 2.000;
+				}
+
+			}
+			[chore_walk]
+			{
+				chore_stances = 5;
+				skrit = select_walk;
+				[anim_files]
+				{
+					00=wl;
+				}
+			}
+		}
+	}
+	[common]
+	{
+		screen_name="Bound Human Tormenter";
+	}
+	[defend] { defense=50; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+            il_spell_1 = ann_r07_spell_bound_human_icesnake;
+            il_spell_2 = ann_r07_spell_bound_human_iceblast;
+            il_spell_3 = ann_r07_spell_bound_human_ice_storm;
+            il_spell_4 = ann_r07_spell_bound_human_healing_hands;
+            il_spell_5 = ann_r07_spell_bound_human_summon_elemental_air;
+        }
+        [equipment]
+        {
+            es_weapon_hand = st_g_c_b_avg;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+	[mind]
+	{
+		jat_cast 						= world\ai\jobs\common\job_cast.skrit
+			?rand_spell					= true;
+
+		melee_engage_range = 16.0;
+		personal_space_range = 0.7;
+		ranged_engage_range = 16.0;
+		sight_range = 16.0;
+	}
+}
+[t:template,n:ann_r07_bound_human_magic]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_magic";
+	specializes = ann_r07_bound_human_magic_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  6, 0;
+			intelligence =  33, 0;
+			dexterity 	 =  6, 0;
+            nature_magic =  18, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 2000;
+		life = 428;
+		max_life = 428;
+		mana = 1000;
+		max_mana = 1000;
+	}
+	[common]
+	{
+		screen_name="Bound Human Tormenter";
+	}
+	[defend] { defense=50; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+            il_spell_1 = ann_r07_spell_bound_human_icesnake;
+            il_spell_2 = ann_r07_spell_bound_human_iceblast;
+            il_spell_3 = ann_r07_spell_bound_human_ice_storm;
+            il_spell_4 = ann_r07_spell_bound_human_healing_hands;
+            il_spell_5 = ann_r07_spell_bound_human_summon_elemental_air;
+        }
+        [equipment]
+        {
+            es_weapon_hand = st_g_c_b_avg;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+}
+[t:template,n:ann_r07_bound_human_magic_boss_base]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_magic_boss_base";
+	specializes = actor_evil;
+	[aspect]
+	{
+        material = steel;
+		model = m_c_xedm_080_pos_1;
+		scale_base = 1.25;
+		[textures]
+		{
+			0 = b_c_xedm_080-01;
+			1 = b_c_xedm_080-02;
+		}
+		[voice]
+		{
+			[die] 					{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_bss_mag_die; }
+			[enemy_spotted]			{ priority = high; * = s_e_ds2_rac_x_bnd_hmn_bss_mag_sgt; }
+			[hit_critical]			{ priority = low; * = s_e_ds2_rac_x_bnd_hmn_bss_mag_hit; }
+	        [move]					{ priority = always; * = s_e_ds2_rac_x_bnd_hmn_bss_mag_mve_lp; }
+		}
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 6;
+		damage_min = 3;
+	}
+	[body]
+	{
+		terrain_movement_permissions = lf_mist | lf_dirt;
+		[bone_translator]
+		{
+			body_anterior = Bip01_Head;
+			body_mid = bip01_spine1;
+			body_posterior = bip01_pelvis;
+			kill_bone = bip01_spine;
+			shield_bone = Bip01_L_thigh;
+			weapon_bone = Bip01_R_thigh;
+		}
+		[chore_dictionary]
+		{
+			chore_prefix = a_c_xedm_080_fs;
+			[chore_attack]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=at;
+				}
+				[anim_durations]
+				{
+					fs0 = 2.000;
+				}
+			}
+			[chore_default]
+			{
+				chore_stances = 0;
+				skrit = infinite_loop;
+				[anim_files]
+				{
+					00=dfs;
+				}
+			}
+			[chore_die]
+			{
+				chore_stances = 0;
+				skrit = select_transition;
+				[anim_files]
+				{
+					00=di;
+				}
+			}
+			[chore_fidget]
+			{
+				chore_stances = 0;
+				skrit = select_fidget;
+				[anim_files]
+				{
+					00=dff;
+					01=dff-02;
+				}
+			}
+			[chore_magic]
+			{
+				chore_stances = 0;
+				skrit = select_attack;
+				[anim_files]
+				{
+					00=at;
+				}
+				//[anim_durations]
+				//{
+				//	fs0 = 3.000;
+				//}
+			}
+			[chore_walk]
+			{
+				chore_stances = 0;
+				skrit = select_walk;
+				[anim_files]
+				{
+					00=wl;
+				}
+			}
+		}
+	}
+	[common]
+	{
+		screen_name="Bound Husk";
+		membership=monster,immune_charm,immune_control,immune_freeze,immune_polymorph,immune_align_change,immune_explode;
+        [template_triggers]
+		{
+			[*]
+			{
+				condition* = receive_world_message("WE_ENTERED_WORLD");
+				single_shot = true;
+				no_trig_bits = true;
+				action* = call_sfx_script("unique_ray_blue(sgx)");
+				action* = call_sfx_script("unique_light_blue(sgx)");
+			}
+		}
+	}
+	[defend] { defense=100; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+            il_spell_1 = ann_r07_spell_bound_husk_lightning_bolt;
+            il_spell_2 = ann_r07_spell_bound_husk_lightning_storm;
+            il_spell_3 = ann_r07_spell_bound_husk_chain_lightning;
+            il_spell_4 = ann_r07_spell_bound_husk_storm;
+        }
+		[pcontent]
+		{
+			[oneof*]
+			{
+				il_main = potion_mana_small;
+			}
+		}
+	}
+	[mind]
+	{
+		jat_cast 						= world\ai\jobs\common\job_cast.skrit
+			?rand_spell					= true;
+
+		melee_engage_range = 16.0;
+		personal_space_range = 0.7;
+		ranged_engage_range = 16.0;
+		sight_range = 16.0;
+	}
+}
+[t:template,n:ann_r07_bound_human_magic_boss_01]
+{
+	category_name = "1W_evil_d";
+	doc = "ann_r07_bound_human_magic_boss_01";
+	specializes = ann_r07_bound_human_magic_boss_base;
+	[actor]
+	{
+		[skills]
+		{
+			strength 	 =  6, 0;
+			intelligence =  50, 0;
+			dexterity 	 =  6, 0;
+            nature_magic =  20, 0;
+		}
+	}
+	[aspect]
+	{
+		experience_value = 6000;
+		life = 3017;
+		max_life = 3017;
+		mana = 3000;
+		max_mana = 3000;
+	}
+	[defend] { defense=120; }
+    [inventory]
+    {
+		selected_active_location = il_spell_1;
+        [other]
+        {
+            il_spell_1 = ann_r07_spell_bound_husk_lightning_bolt;
+            il_spell_2 = ann_r07_spell_bound_husk_lightning_storm;
+            il_spell_3 = ann_r07_spell_bound_husk_chain_lightning;
+            il_spell_4 = ann_r07_spell_bound_husk_storm;
         }
 		[pcontent]
 		{
