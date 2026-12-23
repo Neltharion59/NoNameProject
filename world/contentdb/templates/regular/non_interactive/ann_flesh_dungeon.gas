@@ -1,0 +1,205 @@
+[t:template,n:ann_body_pile_base]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_base";
+	specializes = non_interactive_nonblocking;
+	[aspect]
+	{
+		model = m_i_csl_column-spider-01;
+	}
+}
+[t:template,n:ann_body_pile_01]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_01";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_01;
+        }
+	}
+}
+[t:template,n:ann_body_pile_02]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_02";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_02;
+        }
+	}
+}
+[t:template,n:ann_body_pile_03]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_03";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_03;
+        }
+	}
+}
+[t:template,n:ann_body_pile_04]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_04";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_04;
+        }
+	}
+}
+[t:template,n:ann_body_pile_05]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_05";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_05;
+        }
+	}
+}
+[t:template,n:ann_body_pile_06]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_06";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_06;
+        }
+	}
+}
+[t:template,n:ann_body_pile_07]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_07";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_07;
+        }
+	}
+}
+[t:template,n:ann_body_pile_08]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_08";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_08;
+        }
+	}
+}
+[t:template,n:ann_body_pile_09]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_09";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_09;
+        }
+	}
+}
+[t:template,n:ann_body_pile_10]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_10";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_10;
+        }
+	}
+}
+[t:template,n:ann_body_pile_11]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_11";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_11;
+        }
+	}
+}
+[t:template,n:ann_body_pile_12]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_12";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_12;
+        }
+	}
+}
+[t:template,n:ann_body_pile_13]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_13";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_13;
+        }
+	}
+}
+[t:template,n:ann_body_pile_14]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_14";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_14;
+        }
+	}
+}
+[t:template,n:ann_body_pile_15]
+{
+	category_name = "dead";
+	doc = "ann_body_pile_15";
+	specializes = ann_body_pile_base;
+	[aspect]
+	{
+		[textures]
+        {
+            0 = b_i_csl_ann_lump_flesh_15;
+        }
+	}
+}

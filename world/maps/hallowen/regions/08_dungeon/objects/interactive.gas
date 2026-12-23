@@ -1,0 +1,16 @@
+[t:fountain_csl_mana,n:0x00b00a01]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,-1.66939e-007;
+	  p position = 0.441698,0.242017,-1.36353,0x068b17db;
+	}
+}
+[t:fountain_csl_health,n:0x00b00a02]
+{
+	[placement]
+	{
+	  q orientation = 0,1,0,1.66939e-007;
+	  p position = -0.353092,0.199689,-0.366089,0x7f19a930;
+	}
+}

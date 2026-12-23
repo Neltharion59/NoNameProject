@@ -80,6 +80,37 @@
 	  p position = -1.12309,-1.5,-1.29619,0x33a4d944;
 	}
 }
+[t:trigger_generic,n:0x00a0006b]
+{
+	[common]
+	{
+		dev_instance_text = "VODAYK ATTACK";
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x00A0006D,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00A0006C,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,0.500000,1.000000,"on_first_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = true;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.365,0,0.0400052,0x9545b430;
+	}
+}
 [t:blocking_object,n:0x00a0000a]
 {
 	[aspect]
@@ -96,7 +127,7 @@
 {
 	[placement]
 	{
-	  p position = 1.8936,-19.2996,3.84795,0xa72f5436;
+	  p position = 1.86429,-19.2996,3.81095,0xa72f5436;
 	}
 }
 [t:blocking_object,n:0x00a00010]
@@ -157,5 +188,100 @@
 	{
 	  q orientation = 0,-0.382683,0,0.92388;
 	  p position = 0.764948,-1.87893,-3.39464,0x08ceac44;
+	}
+}
+[t:trigger_generic,n:0x00a00064]
+{
+	[common]
+	{
+		dev_instance_text = "VODAYK ATTACK";
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x00A00061,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00A00062,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00A00063,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,0.500000,1.000000,"on_first_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = true;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,5.96046e-008,0,1;
+	  p position = -0.160991,1.97963,3.86488,0x2aff06c1;
+	}
+}
+[t:trigger_generic,n:0x00a00069]
+{
+	[common]
+	{
+		dev_instance_text = "VODAYK ATTACK";
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x00A00067,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00A00068,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = party_member_within_bounding_box(4.000000,0.500000,1.000000,"on_first_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = true;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.980278,0,-0.0314703,0x3d4fca51;
+	}
+}
+[t:blocking_object,n:0x00a00082]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.08684,-1.75,-3.83676,0xcd57a5c4;
+	}
+}
+[t:blocking_object,n:0x00a00083]
+{
+	[aspect]
+	{
+	  f scale_multiplier = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 5.15045,-1.75,-3.84049,0x1efe371c;
+	}
+}
+[t:blocking_object,n:0x00a00145]
+{
+	[placement]
+	{
+	  q orientation = 0,0.92388,0,-0.382683;
+	  p position = -5.49859,-18.8931,-2.78455,0x92cfc2f3;
 	}
 }

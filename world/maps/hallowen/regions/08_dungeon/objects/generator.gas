@@ -1,0 +1,208 @@
+[t:generator_generic,n:0x00b00936]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B0093A;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  p position = -0.21032,-1.75,-0.0717087,0x85f67585;
+	}
+}
+[t:generator_generic,n:0x00b00937]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B0093B;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  p position = 1.05571,-1.75,-0.00202179,0x85f67585;
+	}
+}
+[t:generator_generic,n:0x00b00938]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B0093C;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.425436,-1.75,-1.30504,0xb5c2e466;
+	}
+}
+[t:generator_generic,n:0x00b00939]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B0093D;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.111691,-1.75,-0.143096,0xb5c2e466;
+	}
+}
+[t:generator_generic,n:0x00b0093f]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B00940;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -7.29344,-3.4,3.40051,0xfaa15eba;
+	}
+}
+[t:generator_generic,n:0x00b00941]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B00944;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -7.30768,-3.4,2.4123,0xfaa15eba;
+	}
+}
+[t:generator_generic,n:0x00b00942]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B00945;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -7.32675,-3.4,1.4197,0xfaa15eba;
+	}
+}
+[t:generator_generic,n:0x00b00943]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r08_crawler";
+	  x initial_command = 0x00B00946;
+	  i num_children_incubating = 5;
+	  f spawn_period = 2;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -7.34836,-3.4,0.502827,0xfaa15eba;
+	}
+}
+[t:generator_generic,n:0x00b00948]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B00949;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.95638,0,-0.0997009,0x4f61e13e;
+	}
+}
+[t:generator_generic,n:0x00b0094a]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B0094B;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.85103,0,0.335663,0xe28942cd;
+	}
+}
+[t:generator_generic,n:0x00b0094d]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B0094E;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -3.02531,0,-0.420288,0x7dbd7eed;
+	}
+}
+[t:generator_generic,n:0x00b0094f]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B00950;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.78211,0,0.65625,0x9906cd4f;
+	}
+}
+[t:generator_generic,n:0x00b00952]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B00953;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.81507,0,-0.169098,0xd08828a6;
+	}
+}
+[t:generator_generic,n:0x00b00954]
+{
+	[generator_basic]
+	{
+		child_template_name = "ann_r07_bound_human_melee";
+	  x initial_command = 0x00B00955;
+	  i num_children_incubating = 5;
+	  f spawn_period = 0.5;
+	}
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.9923,0,0.40506,0xcba57efc;
+	}
+}

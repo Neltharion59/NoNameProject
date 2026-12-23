@@ -1,0 +1,13 @@
+[t:fury_eye,n:0x00b009ef]
+{
+	[aspect]
+	{
+	  b is_selectable = false;
+	  f scale_multiplier = 2;
+	}
+	[placement]
+	{
+	  q orientation = 1.54231e-007,0.382683,0.923879,-6.38847e-008;
+	  p position = 3.92401,-6.47305,-4.70913,0xa919b832;
+	}
+}
